@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Snakestatue02_x2.MDB
+objeto: PLC_MR_SNAKESTATUE02_X2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_Snakestatue02_x2_D.dds   cargada: true

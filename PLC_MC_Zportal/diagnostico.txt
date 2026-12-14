@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_Zportal.MDB
+objeto: PLC_MC_Zportal   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Zportalbase.dds   cargada: true

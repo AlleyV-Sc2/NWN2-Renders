@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_SlumbHag01.MDB
+objeto: PLC_MR_SlumbHag01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\C_Hag_Head01.dds   cargada: true

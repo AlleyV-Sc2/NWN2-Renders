@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_TBLE_2.MDB
+objeto: PLC_MR_TBLE_2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_TBLE02.dds   cargada: true

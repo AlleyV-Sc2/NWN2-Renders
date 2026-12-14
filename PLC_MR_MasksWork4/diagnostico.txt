@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_MasksWork4.MDB
+   RECORTE (lo marca el modelo): PLC_MR_MasksWork  huecos 18%   (modelo PLC_MR_MasksWork4)
+   indicadores de PLC_MR_MasksWork4: 1
+objeto: PLC_MR_MasksWork4   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_MasksWork_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_MasksWork_limpia.png   cargada: true

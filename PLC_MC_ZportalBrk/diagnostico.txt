@@ -1,0 +1,7 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_ZportalBrk.MDB
+objeto: PLC_MC_ZportalBrk   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Zportalbase.dds   cargada: true
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_ZportalBrk.max
+objeto: PLC_MC_ZportalBrk   material: Standardmaterial
+   textura: \\bass\nwn2\Art\Environment\Placeables\_Textures\PLC_MC_Zportalbase.tga   cargada: false
+   textura: \\bass\nwn2\Art\Environment\Placeables\_Textures\PLC_MC_Zportalbase_n.tga   cargada: false

@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_BRDBATH.MDB
+objeto: PLC_MR_BRDBATH   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_BRDBATH.dds   cargada: true

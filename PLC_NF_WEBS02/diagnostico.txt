@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NF_WEBS02.MDB
+   RECORTE (lo marca el modelo): PLC_NF_WEBS01  huecos 43%   (modelo PLC_NF_WEBS02B)
+   indicadores de PLC_NF_WEBS02B: 1
+objeto: PLC_NF_WEBS02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NS_TFALLN1.dds   cargada: true
+objeto: PLC_NF_WEBS02B   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NF_WEBS01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NF_WEBS01_limpia.png   cargada: true

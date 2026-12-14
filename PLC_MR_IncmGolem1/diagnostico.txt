@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_IncmGolem1.MDB
+objeto: PLC_MR_IncmGolem1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\c_Imaskarigolem_body.dds   cargada: true
+objeto: PLC_MR_IncmGolem1B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\c_Imaskarigolem_head.dds   cargada: true

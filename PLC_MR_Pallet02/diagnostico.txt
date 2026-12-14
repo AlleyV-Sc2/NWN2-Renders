@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Pallet02.MDB
+objeto: PLC_MR_pallet02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_CV_wall01.dds   cargada: true

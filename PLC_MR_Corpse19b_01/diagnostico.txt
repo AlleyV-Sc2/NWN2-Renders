@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Corpse19b_01.MDB
+   RECORTE (lo marca el modelo): C_Ogremage_CL_Body01  huecos 6%   (modelo PLC_MR_Corpse19b_01)
+   indicadores de PLC_MR_Corpse19b_01: 1
+objeto: PLC_MR_Corpse19b_01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\C_Ogremage_CL_Body01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\C_Ogremage_CL_Body01_limpia.png   cargada: true

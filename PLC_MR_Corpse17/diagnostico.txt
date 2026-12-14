@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Corpse17.MDB
+objeto: PLC_MR_Corpse17   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\c_Uthraki_CL_Body01.dds   cargada: true
+objeto: PLC_MR_Corpse17b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\c_Uthraki_Head01.dds   cargada: true

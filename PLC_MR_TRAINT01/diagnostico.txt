@@ -1,0 +1,9 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_TRAINT01.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MR_TRAINT01   (modelo PLC_MR_TRAINT01)
+   indicadores de PLC_MR_TRAINT01: 1
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MR_TRAINT01   (modelo PLC_MR_TRAINT01A)
+   indicadores de PLC_MR_TRAINT01A: 9
+objeto: PLC_MR_TRAINT01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_TRAINT01.dds   cargada: true
+objeto: PLC_MR_TRAINT01A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_TRAINT01.dds   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_ANVILCRCK.MDB
+   indicadores de PLC_MR_ANVILCRCK: 8
+objeto: PLC_MR_ANVILCRCK   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_ANVILCRCK.dds   cargada: true
+objeto: PLC_MR_ANVILCRCKB   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NF_TSTUMP3.dds   cargada: true

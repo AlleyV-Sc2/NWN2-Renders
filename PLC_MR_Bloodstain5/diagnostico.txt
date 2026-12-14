@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Bloodstain5.MDB
+   RECORTE (lo marca el modelo): PLC_MR_Bloodstain  huecos 76%   (modelo PLC_MR_BloodStain5)
+   indicadores de PLC_MR_BloodStain5: 1
+objeto: PLC_MR_BloodStain5   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_Bloodstain_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_Bloodstain_limpia.png   cargada: true

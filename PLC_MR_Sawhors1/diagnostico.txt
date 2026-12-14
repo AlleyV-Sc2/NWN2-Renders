@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Sawhors1.MDB
+objeto: PLC_MR_Sawhors1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_Sawhors1.dds   cargada: true

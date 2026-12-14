@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_ARMPile.MDB
+objeto: PLC_MR_ARMPile   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_AARacks01.dds   cargada: true
+objeto: PLC_MR_ARMPileB   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_AARacks03.dds   cargada: true

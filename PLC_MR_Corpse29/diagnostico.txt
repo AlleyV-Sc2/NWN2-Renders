@@ -1,0 +1,11 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Corpse29.MDB
+   RECORTE (automatico): P_HHM_Head22  huecos 16%   (modelo PLC_MR_Corpse29a)
+   RECORTE (automatico): P_HHM_Head22  huecos 16%   (modelo PLC_MR_Corpse29a_L01)
+   RECORTE (automatico): P_HHM_Head22  huecos 16%   (modelo PLC_MR_Corpse29a_L02)
+objeto: PLC_MR_Corpse29   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\N_wizardofthay_body01.dds   cargada: true
+objeto: PLC_MR_Corpse29b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\N_wizardofthay_cape01.dds   cargada: true
+objeto: PLC_MR_Corpse29a   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\P_HHM_Head22_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\P_HHM_Head22_limpia.png   cargada: true

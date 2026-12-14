@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_MERCSTL2A.MDB
+   RECORTE (lo marca el modelo): PLC_MR_MERCSTL1  huecos 17%   (modelo PLC_MR_MERCSTL2A)
+   indicadores de PLC_MR_MERCSTL2A: 1
+objeto: PLC_MR_MERCSTL2A   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_MERCSTL1_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_MERCSTL1_limpia.png   cargada: true

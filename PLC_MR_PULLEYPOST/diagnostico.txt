@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_PULLEYPOST.MDB
+   indicadores de PLC_MR_PULLEYPOSTA: 8
+objeto: PLC_MR_PULLEYPOST   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_MINEENT01.dds   cargada: true
+objeto: PLC_MR_PULLEYPOSTA   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_MINEENT01.dds   cargada: true

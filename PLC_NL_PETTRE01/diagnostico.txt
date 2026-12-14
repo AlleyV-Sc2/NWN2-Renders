@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NL_PETTRE01.MDB
+   RECORTE (automatico): PLC_NL_PETTRE01  huecos 2%   (modelo PLC_NL_PETTRE01)
+objeto: PLC_NL_PETTRE01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NL_PETTRE01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NL_PETTRE01_limpia.png   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MT_SR_lampOFF.MDB
+   RECORTE (lo marca el modelo): PLC_MT_SR_lamp  huecos 5%   (modelo PLC_MT_SR_lampOFF)
+   indicadores de PLC_MT_SR_lampOFF: 1
+objeto: PLC_MT_SR_lampOFF   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MT_SR_lamp_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MT_SR_lamp_limpia.png   cargada: true

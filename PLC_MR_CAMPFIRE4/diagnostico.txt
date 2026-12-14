@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_CAMPFIRE4.MDB
+objeto: PLC_MR_CAMPFIRE4   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_CAMPFIRE4.dds   cargada: true

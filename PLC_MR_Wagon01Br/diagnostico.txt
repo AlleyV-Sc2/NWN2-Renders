@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Wagon01Br.MDB
+objeto: PLC_MR_WAGON01BR   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_Wagon02Br.dds   cargada: true
+objeto: PLC_MR_WAGON01BRB   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_WagonWHL1.dds   cargada: true

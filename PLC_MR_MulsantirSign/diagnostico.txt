@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_MulsantirSign.MDB
+   RECORTE (automatico): PLC_MR_MasksWork  huecos 18%   (modelo PLC_MR_MulsantirSign)
+objeto: PLC_MR_MulsantirSign   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_MasksWork_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_MasksWork_limpia.png   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_AXEREST1.MDB
+   indicadores de PLC_MR_AXEREST1A: 8
+objeto: PLC_MR_AXEREST1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_WOODP01.dds   cargada: true
+objeto: PLC_MR_AXEREST1A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_WOODP01.dds   cargada: true

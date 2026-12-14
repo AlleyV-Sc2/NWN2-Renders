@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_HPUMP1.MDB
+   indicadores de PLC_MR_HPUMP1A: 8
+objeto: PLC_MR_HPUMP1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_HPUMP1.dds   cargada: true
+objeto: PLC_MR_HPUMP1A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_HPUMP1.dds   cargada: true

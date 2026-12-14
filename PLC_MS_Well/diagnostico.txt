@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MS_Well.MDB
+   RECORTE (lo marca el modelo): PLC_BS_House  huecos 8%   (modelo PLC_MS_Well)
+   indicadores de PLC_MS_Well: 1
+objeto: PLC_MS_Well   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BS_House_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BS_House_limpia.png   cargada: true

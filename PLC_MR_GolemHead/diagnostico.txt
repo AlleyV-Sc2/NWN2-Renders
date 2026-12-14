@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_GolemHead.MDB
+objeto: PLC_MR_GolemHead   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\c_Imaskarigolem_head.dds   cargada: true

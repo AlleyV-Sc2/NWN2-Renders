@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Corpse30.MDB
+   RECORTE (automatico): PLC_MR_Corpse30  huecos 9%   (modelo PLC_MR_Corpse30)
+objeto: PLC_MR_Corpse30   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_Corpse30_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_Corpse30_limpia.png   cargada: true

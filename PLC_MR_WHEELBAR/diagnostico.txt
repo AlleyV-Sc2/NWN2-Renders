@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_WHEELBAR.MDB
+   indicadores de PLC_MR_WHEELBARA: 8
+objeto: PLC_MR_WHEELBAR   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_Wheelbar.dds   cargada: true
+objeto: PLC_MR_WHEELBARA   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_Wheelbar.dds   cargada: true

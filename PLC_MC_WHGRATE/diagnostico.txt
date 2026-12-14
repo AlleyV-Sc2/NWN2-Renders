@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_WHGRATE.MDB
+   indicadores de PLC_MC_WHGRATE: 128
+objeto: PLC_MC_WHGRATE   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_WHGRATE.dds   cargada: true

@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Corpse26.MDB
+   RECORTE (lo marca el modelo): PLC_MR_Corpse26  huecos 1%   (modelo PLC_MR_Corpse26)
+   indicadores de PLC_MR_Corpse26: 1
+   RECORTE (automatico): PLC_MR_Corpse26  huecos 1%   (modelo PLC_MR_Corpse26_L01)
+   RECORTE (automatico): PLC_MR_Corpse26  huecos 1%   (modelo PLC_MR_Corpse26_L02)
+objeto: PLC_MR_Corpse26   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_Corpse26_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_Corpse26_limpia.png   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Litter3.MDB
+   RECORTE (lo marca el modelo): PLC_MR_Litter  huecos 56%   (modelo PLC_MR_Litter3)
+   indicadores de PLC_MR_Litter3: 1
+objeto: PLC_MR_Litter3   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_Litter_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_Litter_limpia.png   cargada: true

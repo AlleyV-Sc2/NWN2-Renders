@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Silkdrape03_X2.MDB
+   RECORTE (lo marca el modelo): PLC_MR_Silkdrape01_X2_D  huecos 100%   (modelo PLC_MR_Silkdrape03_X2)
+   indicadores de PLC_MR_Silkdrape03_X2: 1
+objeto: PLC_MR_Silkdrape03_X2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_Silkdrape01_X2_D_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_Silkdrape01_X2_D_limpia.png   cargada: true

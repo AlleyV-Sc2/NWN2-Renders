@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_BUCKET01.MDB
+   indicadores de PLC_MR_BUCKET01A: 8
+objeto: PLC_MR_BUCKET01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_BUCKET01.dds   cargada: true
+objeto: PLC_MR_BUCKET01A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_BUCKET01.dds   cargada: true

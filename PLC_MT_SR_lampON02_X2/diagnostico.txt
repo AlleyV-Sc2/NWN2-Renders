@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MT_SR_lampON02_X2.MDB
+   RECORTE (lo marca el modelo): PLC_MT_SR_lamp02_x2  huecos 5%   (modelo PLC_MT_SR_lampON02_X2)
+   indicadores de PLC_MT_SR_lampON02_X2: 1
+objeto: PLC_MT_SR_lampON02_X2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MT_SR_lamp02_x2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MT_SR_lamp02_x2_limpia.png   cargada: true

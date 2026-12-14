@@ -1,0 +1,9 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_RUIN_ENTRANCE.MDB
+objeto: PLC_MR_RUIN_ENTRANCE   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_RUIN_ENTRANCE.dds   cargada: true
+objeto: PLC_MR_RUIN_ENTRANCEB   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_RUINS07.dds   cargada: true
+objeto: PLC_MR_RUIN_ENTRANCEC   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_GRAVE03.dds   cargada: true
+objeto: PLC_MR_RUIN_ENTRANCED   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_RUIN_ENTRANCEC.dds   cargada: true

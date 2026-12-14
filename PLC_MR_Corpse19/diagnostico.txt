@@ -1,0 +1,11 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Corpse19.MDB
+   RECORTE (lo marca el modelo): C_Ogremage_CL_Body01  huecos 6%   (modelo PLC_MR_Corpse19)
+   indicadores de PLC_MR_Corpse19: 1
+   RECORTE (lo marca el modelo): C_Ogremage_Head01  huecos 0%   (modelo PLC_MR_Corpse19b)
+   indicadores de PLC_MR_Corpse19b: 1
+objeto: PLC_MR_Corpse19   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\C_Ogremage_CL_Body01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\C_Ogremage_CL_Body01_limpia.png   cargada: true
+objeto: PLC_MR_Corpse19b   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\C_Ogremage_Head01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\C_Ogremage_Head01_limpia.png   cargada: true

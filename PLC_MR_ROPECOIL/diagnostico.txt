@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_ROPECOIL.MDB
+objeto: PLC_MR_ROPECOIL   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_ROPECOIL.dds   cargada: true

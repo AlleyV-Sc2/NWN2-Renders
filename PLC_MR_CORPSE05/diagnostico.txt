@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_CORPSE05.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MR_CORPSE05C   (modelo PLC_MR_CORPSE05)
+   indicadores de PLC_MR_CORPSE05: 1
+objeto: PLC_MR_CORPSE05   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_CORPSE05C.dds   cargada: true

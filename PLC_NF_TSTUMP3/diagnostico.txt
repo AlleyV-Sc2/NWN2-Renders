@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NF_TSTUMP3.MDB
+objeto: PLC_NF_TSTUMP3   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NF_TSTUMP3.dds   cargada: true

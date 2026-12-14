@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_PITCHFRK.MDB
+   indicadores de PLC_MR_PITCHFRKA: 8
+objeto: PLC_MR_PITCHFRK   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_SHOVEL01.dds   cargada: true
+objeto: PLC_MR_PITCHFRKA   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_SHOVEL01.dds   cargada: true

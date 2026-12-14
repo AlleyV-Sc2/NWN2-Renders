@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_ARCHYT1.MDB
+objeto: PLC_MR_ARCHYT1B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_WOOD.dds   cargada: true
+objeto: PLC_MR_ARCHYT1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_PROPS.dds   cargada: true

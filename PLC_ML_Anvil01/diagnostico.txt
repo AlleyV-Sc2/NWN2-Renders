@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_ML_Anvil01.MDB
+objeto: PLC_ML_ANVIL01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_ANVILCRCK.dds   cargada: true
+objeto: PLC_ML_ANVIL01B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NF_TSTUMP3.dds   cargada: true

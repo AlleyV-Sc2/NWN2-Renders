@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MS_TRACKSHM.MDB
+   RECORTE (lo marca el modelo): PLC_MS_TRACKSHM  huecos 40%   (modelo PLC_MS_TRACKSHM)
+   indicadores de PLC_MS_TRACKSHM: 1
+objeto: PLC_MS_TRACKSHM   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MS_TRACKSHM_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MS_TRACKSHM_limpia.png   cargada: true

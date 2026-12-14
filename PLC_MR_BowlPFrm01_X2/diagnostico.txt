@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_BowlPFrm01_X2.MDB
+objeto: PLC_MR_BowlPFrm_X2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_BowlPFrm_X2.dds   cargada: true
+objeto: PLC_MR_BowlPFrm_X2b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_BowlPFrm_X2.dds   cargada: true

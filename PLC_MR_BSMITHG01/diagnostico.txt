@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_BSMITHG01.MDB
+   indicadores de PLC_MR_BSMITHG01A: 8
+objeto: PLC_MR_BSMITHG01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_BSMITHG01.dds   cargada: true
+objeto: PLC_MR_BSMITHG01A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_BSMITHG01.dds   cargada: true

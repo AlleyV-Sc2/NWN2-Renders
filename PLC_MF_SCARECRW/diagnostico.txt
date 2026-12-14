@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MF_SCARECRW.MDB
+   RECORTE (lo marca el modelo): PLC_MF_SCARECRW  huecos 14%   (modelo PLC_MF_SCARECRW)
+   indicadores de PLC_MF_SCARECRW: 1
+objeto: PLC_MF_SCARECRW   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MF_SCARECRW_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MF_SCARECRW_limpia.png   cargada: true

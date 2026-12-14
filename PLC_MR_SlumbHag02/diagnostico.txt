@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_SlumbHag02.MDB
+   RECORTE (automatico): C_Hag_Head01  huecos 1%   (modelo PLC_MR_SlumbHag02)
+objeto: PLC_MR_SlumbHag02   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\C_Hag_Head01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\C_Hag_Head01_limpia.png   cargada: true

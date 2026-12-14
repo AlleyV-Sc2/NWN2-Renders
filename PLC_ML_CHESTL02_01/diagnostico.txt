@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_ML_CHESTL02_01.mdb
+objeto: PLC_ML_CHESTL02_01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_ML_CHESTL02.dds   cargada: true

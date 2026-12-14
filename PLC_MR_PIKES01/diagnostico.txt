@@ -1,0 +1,9 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_PIKES01.MDB
+objeto: PLC_MR_PIKES01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_PIKES01A.dds   cargada: true
+objeto: PLC_MR_PIKES01B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_PIKES01B.dds   cargada: true
+objeto: PLC_MR_PIKES01C   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_PIKES01C.dds   cargada: true
+objeto: PLC_MR_PIKES01D   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_PIKES01D.dds   cargada: true

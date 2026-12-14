@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Runed_Col_BRK01.MDB
+objeto: PLC_MR_Runed_Col_BRK01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_Runed_column01.dds   cargada: true

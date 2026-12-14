@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_PLOW02.MDB
+   indicadores de PLC_MR_PLOW02A: 8
+objeto: PLC_MR_PLOW02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_PLOW01.dds   cargada: true
+objeto: PLC_MR_PLOW02A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_PLOW01.dds   cargada: true

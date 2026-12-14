@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_ML_POSTLAMPBON.MDB
+   RECORTE (automatico): PLC_ML_Postlamp  huecos 21%   (modelo PLC_ML_POSTLAMPBON)
+   indicadores de PLC_ML_POSTLAMPBONA: 8
+objeto: PLC_ML_POSTLAMPBON   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_ML_Postlamp_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_ML_Postlamp_limpia.png   cargada: true
+objeto: PLC_ML_POSTLAMPBONA   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_ML_Postlamp.dds   cargada: true

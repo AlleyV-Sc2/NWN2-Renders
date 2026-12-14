@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_CaveRuin01.MDB
+objeto: PLC_MR_CaveRuin01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_SR_Wall01.dds   cargada: true

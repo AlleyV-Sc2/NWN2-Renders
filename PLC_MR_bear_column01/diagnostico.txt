@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_bear_column01.MDB
+objeto: PLC_MR_bear_column01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_bear_statue01.dds   cargada: true

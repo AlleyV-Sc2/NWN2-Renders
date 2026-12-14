@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Stalls1.MDB
+   RECORTE (automatico): PLC_BR_House  huecos 9%   (modelo PLC_BR_Stalls1)
+objeto: PLC_BR_Stalls1   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_House_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_House_limpia.png   cargada: true

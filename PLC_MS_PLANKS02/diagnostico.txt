@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MS_PLANKS02.MDB
+objeto: PLC_MS_PLANKS02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MS_PLANKS01.dds   cargada: true

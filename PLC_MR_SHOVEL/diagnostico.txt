@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_SHOVEL.MDB
+   indicadores de PLC_MR_SHOVELA: 8
+objeto: PLC_MR_SHOVEL   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_SHOVEL01.dds   cargada: true
+objeto: PLC_MR_SHOVELA   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_SHOVEL01.dds   cargada: true

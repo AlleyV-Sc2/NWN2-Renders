@@ -1,0 +1,10 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Wagon01.MDB
+   RECORTE (lo marca el modelo): PLC_MC_HAY03  huecos 17%   (modelo PLC_MR_WAGON01B)
+   indicadores de PLC_MR_WAGON01B: 1
+objeto: PLC_MR_WAGON01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_Wagon01.dds   cargada: true
+objeto: PLC_MR_WAGON01B   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_HAY03_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_HAY03_limpia.png   cargada: true
+objeto: PLC_MR_WAGON01C   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LANTERN02.dds   cargada: true

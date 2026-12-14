@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_BrokenSpear_X2.MDB
+objeto: PLC_MR_BrokenSpear_X2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\w_Baxe02.dds   cargada: true

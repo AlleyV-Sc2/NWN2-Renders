@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_FIELDS01.MDB
+   RECORTE (lo marca el modelo): PLC_MR_FIELDS01  huecos 7%   (modelo PLC_MR_FIELDS01)
+   indicadores de PLC_MR_FIELDS01: 1
+objeto: PLC_MR_FIELDS01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_FIELDS01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MR_FIELDS01_limpia.png   cargada: true
+objeto: PLC_MR_FIELDS01B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_FIELDS02.dds   cargada: true

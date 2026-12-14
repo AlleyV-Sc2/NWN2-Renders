@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_WVANE01_01.MDB
+   RECORTE (lo marca el modelo): PLC_MC_Wvane01  huecos 37%   (modelo PLC_MC_WVANE01_01)
+   indicadores de PLC_MC_WVANE01_01: 1
+objeto: PLC_MC_WVANE01_01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Wvane01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Wvane01_limpia.png   cargada: true

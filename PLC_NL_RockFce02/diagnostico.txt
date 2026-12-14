@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NL_RockFce02.MDB
+objeto: PLC_NL_RockFce02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NL_CaveEnt01.dds   cargada: true

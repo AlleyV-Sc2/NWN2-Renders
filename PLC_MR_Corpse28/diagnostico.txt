@@ -1,0 +1,7 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Corpse28.MDB
+objeto: PLC_MR_Corpse28   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\N_wizardofthay_female_body01.dds   cargada: true
+objeto: PLC_MR_Corpse28b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\N_wizardofthay_female_body01.dds   cargada: true
+objeto: PLC_MR_Corpse28a   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\P_HHF_Head15.dds   cargada: true

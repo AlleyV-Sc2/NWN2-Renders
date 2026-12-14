@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_MWBench.MDB
+objeto: PLC_MR_MWBench   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_MWBench.dds   cargada: true

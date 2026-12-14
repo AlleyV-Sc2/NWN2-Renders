@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_SAW01.MDB
+   TEXTURA NO ENCONTRADA: gr_lot01   (modelo vil_210)
+   TEXTURA NO ENCONTRADA: saw   (modelo aaa_40)
+objeto: vil_210   material: Standardmaterial
+objeto: aaa_40   material: Standardmaterial

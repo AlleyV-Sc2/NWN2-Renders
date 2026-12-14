@@ -1,0 +1,10 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_WeapRck01.MDB
+   RECORTE (automatico): PLC_MC_WeapRck01  huecos 44%   (modelo PLC_MC_WEAPRCK01A)
+   indicadores de PLC_MC_WEAPRCK01B: 8
+objeto: PLC_MC_WEAPRCK01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_ML_Smith01.dds   cargada: true
+objeto: PLC_MC_WEAPRCK01A   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_WeapRck01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_WeapRck01_limpia.png   cargada: true
+objeto: PLC_MC_WEAPRCK01B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_WeapRck01.dds   cargada: true

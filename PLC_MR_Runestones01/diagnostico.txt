@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MR_Runestones01.MDB
+   RECORTE (lo marca el modelo): TL_CV_spirit_trap02  huecos 84%   (modelo PLC_MR_Runestones01B)
+   indicadores de PLC_MR_Runestones01B: 97
+objeto: PLC_MR_Runestones01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_CV_spirit_trap03.dds   cargada: true
+objeto: PLC_MR_Runestones01B   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_CV_spirit_trap02_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_CV_spirit_trap02_limpia.png   cargada: true
