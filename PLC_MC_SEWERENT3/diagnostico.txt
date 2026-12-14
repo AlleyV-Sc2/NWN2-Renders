@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SEWERENT3.MDB
+   indicadores de PLC_MC_SEWERENT3A: 8
+objeto: PLC_MC_SEWERENT3   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_SEWERENT3.dds   cargada: true
+objeto: PLC_MC_SEWERENT3A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_SEWERENT3.dds   cargada: true

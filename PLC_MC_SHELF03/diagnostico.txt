@@ -1,0 +1,19 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SHELF03.MDB
+   RECORTE (lo marca el modelo): PLC_MC_Shelves  huecos 14%   (modelo PLC_MC_SHELF03)
+   indicadores de PLC_MC_SHELF03: 1
+   RECORTE (lo marca el modelo): PLC_MC_Shelves  huecos 14%   (modelo PLC_MC_SHELF03A)
+   indicadores de PLC_MC_SHELF03A: 9
+   RECORTE (lo marca el modelo): PLC_MC_Shelves  huecos 14%   (modelo PLC_MC_SHELF03_L01)
+   indicadores de PLC_MC_SHELF03_L01: 1
+   RECORTE (lo marca el modelo): PLC_MC_Shelves  huecos 14%   (modelo PLC_MC_SHELF03A_L01)
+   indicadores de PLC_MC_SHELF03A_L01: 9
+   RECORTE (lo marca el modelo): PLC_MC_Shelves  huecos 14%   (modelo PLC_MC_SHELF03_L02)
+   indicadores de PLC_MC_SHELF03_L02: 1
+   RECORTE (lo marca el modelo): PLC_MC_Shelves  huecos 14%   (modelo PLC_MC_SHELF03A_L02)
+   indicadores de PLC_MC_SHELF03A_L02: 9
+objeto: PLC_MC_SHELF03   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Shelves_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Shelves_limpia.png   cargada: true
+objeto: PLC_MC_SHELF03A   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Shelves_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Shelves_limpia.png   cargada: true

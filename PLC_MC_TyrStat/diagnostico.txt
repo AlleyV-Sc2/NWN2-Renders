@@ -1,0 +1,20 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_TyrStat.MDB
+   RECORTE (lo marca el modelo): PLC_MC_TyrStat  huecos 5%   (modelo PLC_MC_TyrStat)
+   indicadores de PLC_MC_TyrStat: 1
+   RECORTE (lo marca el modelo): PLC_MC_TyrStat  huecos 5%   (modelo PLC_MC_TyrStatA)
+   indicadores de PLC_MC_TyrStatA: 9
+   RECORTE (lo marca el modelo): PLC_MC_TyrStat  huecos 5%   (modelo PLC_MC_TyrStat_L01)
+   indicadores de PLC_MC_TyrStat_L01: 1
+   RECORTE (lo marca el modelo): PLC_MC_TyrStat  huecos 5%   (modelo PLC_MC_TyrStat_L02)
+   indicadores de PLC_MC_TyrStat_L02: 1
+   RECORTE (lo marca el modelo): PLC_MC_TyrStat  huecos 5%   (modelo Object01)
+   indicadores de Object01: 1
+objeto: PLC_MC_TyrStat   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TyrStat_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TyrStat_limpia.png   cargada: true
+objeto: PLC_MC_TyrStatA   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TyrStat_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TyrStat_limpia.png   cargada: true
+objeto: Object01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TyrStat_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TyrStat_limpia.png   cargada: true

@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_STATUE4.MDB
+   indicadores de PLC_MC_STATUE4: 8
+objeto: PLC_MC_STATUE4   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STATUE4.dds   cargada: true

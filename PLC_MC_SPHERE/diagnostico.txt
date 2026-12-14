@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SPHERE.MDB
+   TEXTURA NO ENCONTRADA: sphere   (modelo PLC_MC_SPHERE)
+   TEXTURA NO ENCONTRADA: sphere   (modelo PLC_MC_SPHERE_01)
+objeto: PLC_MC_SPHERE   material: Standardmaterial
+objeto: PLC_MC_SPHERE_01   material: Standardmaterial

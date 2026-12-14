@@ -1,0 +1,12 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SFSTATUE12b.MDB
+   RECORTE (lo marca el modelo): PLC_MC_SFSTATUE10  huecos 39%   (modelo PLC_MC_SFSTATUE12b_01)
+   indicadores de PLC_MC_SFSTATUE12b_01: 1
+   RECORTE (lo marca el modelo): PLC_MC_SFSTATUE10  huecos 39%   (modelo PLC_MC_SFSTATUE12bA_L01)
+   indicadores de PLC_MC_SFSTATUE12bA_L01: 1
+   RECORTE (lo marca el modelo): PLC_MC_SFSTATUE10  huecos 39%   (modelo PLC_MC_SFSTATUE12bA_L02)
+   indicadores de PLC_MC_SFSTATUE12bA_L02: 1
+objeto: PLC_MC_SFSTATUE12b_01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_SFSTATUE10_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_SFSTATUE10_limpia.png   cargada: true
+objeto: PLC_MC_SFSTATUE12b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_SFSTATUE02.dds   cargada: true

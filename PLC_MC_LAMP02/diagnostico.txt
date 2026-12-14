@@ -1,0 +1,9 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_LAMP02.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MC_LAMP02   (modelo PLC_MC_LAMP02)
+   indicadores de PLC_MC_LAMP02: 1
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MC_LAMP02   (modelo PLC_MC_LAMP02A)
+   indicadores de PLC_MC_LAMP02A: 9
+objeto: PLC_MC_LAMP02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LAMP02.dds   cargada: true
+objeto: PLC_MC_LAMP02A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LAMP02.dds   cargada: true

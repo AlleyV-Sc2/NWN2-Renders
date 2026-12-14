@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_TGEAR04.MDB
+   RECORTE (lo marca el modelo): PLC_MX_TGEAR04  huecos 1%   (modelo PLC_MC_TGEAR04)
+   indicadores de PLC_MC_TGEAR04: 1
+objeto: PLC_MC_TGEAR04   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MX_TGEAR04_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MX_TGEAR04_limpia.png   cargada: true

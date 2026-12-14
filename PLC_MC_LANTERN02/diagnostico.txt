@@ -1,0 +1,9 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_LANTERN02.MDB
+   indicadores de PLC_MC_LANTERN02_g: 32
+   indicadores de PLC_MC_LANTERN02A: 8
+objeto: PLC_MC_LANTERN02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LANTERN02.dds   cargada: true
+objeto: PLC_MC_LANTERN02_g   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LANTERN02.dds   cargada: true
+objeto: PLC_MC_LANTERN02A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LANTERN02.dds   cargada: true

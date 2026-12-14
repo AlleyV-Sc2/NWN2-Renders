@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_LATHANDER.MDB
+   indicadores de PLC_MC_LATHANDERA: 8
+objeto: PLC_MC_LATHANDER   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LATHANDER.dds   cargada: true
+objeto: PLC_MC_LATHANDERA   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LATHANDER.dds   cargada: true

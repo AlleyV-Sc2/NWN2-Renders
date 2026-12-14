@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_LOOM1.MDB
+   RECORTE (lo marca el modelo): PLC_MC_LOOM1  huecos 33%   (modelo PLC_MC_LOOM1)
+   indicadores de PLC_MC_LOOM1: 1
+objeto: PLC_MC_LOOM1   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_LOOM1_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_LOOM1_limpia.png   cargada: true

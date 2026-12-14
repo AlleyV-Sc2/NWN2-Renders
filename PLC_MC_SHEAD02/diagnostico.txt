@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SHEAD02.MDB
+objeto: PLC_MC_SHEAD02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_TABLE07.dds   cargada: true
+objeto: PLC_MC_SHEAD02B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_BearHead.dds   cargada: true

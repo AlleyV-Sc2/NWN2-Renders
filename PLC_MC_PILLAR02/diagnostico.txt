@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_PILLAR02.MDB
+objeto: PLC_MC_PILLAR02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_SI_Pillar01.dds   cargada: true

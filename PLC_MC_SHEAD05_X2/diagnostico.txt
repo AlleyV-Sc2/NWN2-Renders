@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SHEAD05_X2.MDB
+   RECORTE (lo marca el modelo): c_worg_cl_body01  huecos 10%   (modelo PLC_MC_SHEAD05_X2)
+   indicadores de PLC_MC_SHEAD05_X2: 1
+objeto: PLC_MC_SHEAD05B_X2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_TABLE07.dds   cargada: true
+objeto: PLC_MC_SHEAD05_X2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\c_worg_cl_body01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\c_worg_cl_body01_limpia.png   cargada: true

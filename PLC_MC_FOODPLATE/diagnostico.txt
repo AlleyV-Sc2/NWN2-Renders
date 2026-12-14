@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_FOODPLATE.MDB
+   RECORTE (lo marca el modelo): PLC_MX_FOODPLATE  huecos 3%   (modelo PLC_MC_FOODPLATE)
+   indicadores de PLC_MC_FOODPLATE: 1
+objeto: PLC_MC_FOODPLATE   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MX_FOODPLATE_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MX_FOODPLATE_limpia.png   cargada: true

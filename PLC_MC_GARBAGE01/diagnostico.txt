@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_GARBAGE01.MDB
+   RECORTE (automatico): PLC_MC_GARBAGE01  huecos 18%   (modelo PLC_MC_GARBAGE)
+objeto: PLC_MC_GARBAGE   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_GARBAGE01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_GARBAGE01_limpia.png   cargada: true

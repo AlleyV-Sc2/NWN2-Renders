@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_MEATSLAB.MDB
+objeto: PLC_MC_MEATSLAB   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_MEATSLAB.dds   cargada: true

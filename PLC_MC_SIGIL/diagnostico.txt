@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SIGIL.MDB
+   RECORTE (lo marca el modelo): PLC_MC_SIGIL  huecos 51%   (modelo PLC_MC_SIGIL)
+   indicadores de PLC_MC_SIGIL: 1
+objeto: PLC_MC_SIGIL   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_SIGIL_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_SIGIL_limpia.png   cargada: true

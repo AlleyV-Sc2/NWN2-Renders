@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_LAMP07.MDB
+   RECORTE (automatico): PLC_MC_LAMP05  huecos 0%   (modelo PLC_MC_LAMP07)
+   indicadores de PLC_MC_LAMP07A: 8
+objeto: PLC_MC_LAMP07   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_LAMP05_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_LAMP05_limpia.png   cargada: true
+objeto: PLC_MC_LAMP07A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LAMP05.dds   cargada: true

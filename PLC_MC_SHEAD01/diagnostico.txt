@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SHEAD01.MDB
+   indicadores de PLC_MC_SHEAD01: 64
+objeto: PLC_MC_SHEAD01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_TABLE07.dds   cargada: true
+objeto: PLC_MC_SHEAD01B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_SHEADP.dds   cargada: true

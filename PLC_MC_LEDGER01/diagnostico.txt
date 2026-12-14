@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_LEDGER01.MDB
+   RECORTE (lo marca el modelo): PLC_MC_LEDGER01  huecos 3%   (modelo PLC_MC_LEDGER01B)
+   indicadores de PLC_MC_LEDGER01B: 1
+objeto: PLC_MC_LEDGER01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_TABLE07.dds   cargada: true
+objeto: PLC_MC_LEDGER01B   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_LEDGER01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_LEDGER01_limpia.png   cargada: true

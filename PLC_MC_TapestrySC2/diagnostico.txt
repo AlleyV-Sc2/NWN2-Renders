@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_TapestrySC2.MDB
+   RECORTE (lo marca el modelo): PLC_MC_TapestrySC2  huecos 33%   (modelo PLC_MC_TapestrySC2)
+   indicadores de PLC_MC_TapestrySC2: 1
+objeto: PLC_MC_TapestrySC2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TapestrySC2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TapestrySC2_limpia.png   cargada: true

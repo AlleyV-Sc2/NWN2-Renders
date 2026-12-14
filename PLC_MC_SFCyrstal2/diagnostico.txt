@@ -1,0 +1,15 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SFCyrstal2.MDB
+   RECORTE (lo marca el modelo): PLC_MC_SFCyrstal1  huecos 20%   (modelo PLC_MC_SFCyrstal2)
+   indicadores de PLC_MC_SFCyrstal2: 1
+   RECORTE (lo marca el modelo): PLC_MC_SFCyrstal1  huecos 20%   (modelo PLC_MC_SFCyrstal2A)
+   indicadores de PLC_MC_SFCyrstal2A: 9
+   RECORTE (lo marca el modelo): PLC_MC_SFCyrstal1  huecos 20%   (modelo PLC_MC_SFCyrstal2_L01)
+   indicadores de PLC_MC_SFCyrstal2_L01: 1
+   RECORTE (lo marca el modelo): PLC_MC_SFCyrstal1  huecos 20%   (modelo PLC_MC_SFCyrstal2_L02)
+   indicadores de PLC_MC_SFCyrstal2_L02: 1
+objeto: PLC_MC_SFCyrstal2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_SFCyrstal1_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_SFCyrstal1_limpia.png   cargada: true
+objeto: PLC_MC_SFCyrstal2A   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_SFCyrstal1_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_SFCyrstal1_limpia.png   cargada: true

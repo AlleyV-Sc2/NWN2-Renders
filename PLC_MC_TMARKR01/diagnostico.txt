@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_TMARKR01.MDB
+objeto: PLC_MC_TMARKR01_01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NR_BOULDR01.dds   cargada: true
+objeto: PLC_MC_TMARKR01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_TMARKR01.dds   cargada: true

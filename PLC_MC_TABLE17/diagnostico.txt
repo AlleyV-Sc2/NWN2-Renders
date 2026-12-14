@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_TABLE17.MDB
+   RECORTE (lo marca el modelo): PLC_MX_TGEAR02  huecos 2%   (modelo PLC_MC_TABLE17)
+   indicadores de PLC_MC_TABLE17: 1
+objeto: PLC_MC_TABLE17   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MX_TGEAR02_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MX_TGEAR02_limpia.png   cargada: true

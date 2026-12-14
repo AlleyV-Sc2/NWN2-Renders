@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_MERCHWAGON1.MDB
+objeto: PLC_MC_MERCHWAGON1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_SN_MERCHWAGON1.dds   cargada: true

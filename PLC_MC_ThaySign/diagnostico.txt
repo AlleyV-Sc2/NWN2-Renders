@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_ThaySign.MDB
+   RECORTE (lo marca el modelo): PLC_WC_ThayWall  huecos 5%   (modelo PLC_MC_ThaySign)
+   indicadores de PLC_MC_ThaySign: 1
+objeto: PLC_MC_ThaySign   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_ThayWall_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_ThayWall_limpia.png   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_THRONE.MDB
+   RECORTE (lo marca el modelo): PLC_MC_THRONE  huecos 2%   (modelo PLC_MC_THRONE)
+   indicadores de PLC_MC_THRONE: 1
+objeto: PLC_MC_THRONE   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_THRONE_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_THRONE_limpia.png   cargada: true

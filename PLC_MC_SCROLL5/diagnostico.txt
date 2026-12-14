@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SCROLL5.MDB
+   indicadores de PLC_MC_SCROLL5A: 8
+objeto: PLC_MC_SCROLL5   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_CBENCH03.dds   cargada: true
+objeto: PLC_MC_SCROLL5A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_CBENCH03.dds   cargada: true

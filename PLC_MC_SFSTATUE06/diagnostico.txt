@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SFSTATUE06.MDB
+objeto: PLC_MC_SFSTATUE06b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_SFSTATUE05.dds   cargada: true
+objeto: PLC_MC_SFSTATUE06   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_SFSTATUE05.dds   cargada: true

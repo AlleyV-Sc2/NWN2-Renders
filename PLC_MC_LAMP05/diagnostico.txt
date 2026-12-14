@@ -1,0 +1,11 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_LAMP05.MDB
+   RECORTE (lo marca el modelo): PLC_MC_LAMP05  huecos 0%   (modelo PLC_MC_LAMP05)
+   indicadores de PLC_MC_LAMP05: 1
+   RECORTE (lo marca el modelo): PLC_MC_LAMP05  huecos 0%   (modelo PLC_MC_LAMP05A)
+   indicadores de PLC_MC_LAMP05A: 9
+objeto: PLC_MC_LAMP05   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_LAMP05_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_LAMP05_limpia.png   cargada: true
+objeto: PLC_MC_LAMP05A   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_LAMP05_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_LAMP05_limpia.png   cargada: true

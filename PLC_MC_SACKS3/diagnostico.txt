@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SACKS3.MDB
+   TEXTURA NO ENCONTRADA: PLC_MC_SACK3   (modelo PLC_MC_SACKS3)
+objeto: PLC_MC_SACKS3   material: Standardmaterial

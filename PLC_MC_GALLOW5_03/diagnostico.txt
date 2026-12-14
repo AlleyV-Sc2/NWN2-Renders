@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_GALLOW5_03.MDB
+objeto: PLC_MC_GALLOW5_03   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\c_hagspawn_cl_body02.dds   cargada: true

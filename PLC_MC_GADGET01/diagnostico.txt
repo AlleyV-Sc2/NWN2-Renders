@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_GADGET01.MDB
+   indicadores de PLC_MC_GADGET01A: 8
+objeto: PLC_MC_GADGET01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_CBENCH01.dds   cargada: true
+objeto: PLC_MC_GADGET01A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_CBENCH01.dds   cargada: true

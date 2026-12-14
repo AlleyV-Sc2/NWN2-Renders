@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_LIQCABBY.MDB
+   indicadores de PLC_MC_LIQCABBYB: 8
+objeto: PLC_MC_LIQCABBYA   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_CABINET1.dds   cargada: true
+objeto: PLC_MC_LIQCABBYB   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LIQCABBY.dds   cargada: true

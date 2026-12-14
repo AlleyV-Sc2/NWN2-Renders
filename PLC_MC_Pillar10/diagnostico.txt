@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_Pillar10.MDB
+   RECORTE (automatico): TL_SF_tileset  huecos 5%   (modelo PLC_MC_Pillar10)
+   indicadores de PLC_MC_Pillar10: 64
+objeto: PLC_MC_Pillar10   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_SF_tileset_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_SF_tileset_limpia.png   cargada: true

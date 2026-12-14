@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_PILLOW06.MDB
+objeto: PLC_MC_PILLOW06   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Bed02.dds   cargada: true

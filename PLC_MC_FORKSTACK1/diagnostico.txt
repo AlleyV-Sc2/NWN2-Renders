@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_FORKSTACK1.MDB
+   RECORTE (lo marca el modelo): PLC_MC_EvilTandC  huecos 4%   (modelo PLC_MC_FORKSTACK1)
+   indicadores de PLC_MC_FORKSTACK1: 1
+objeto: PLC_MC_FORKSTACK1   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_EvilTandC_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_EvilTandC_limpia.png   cargada: true

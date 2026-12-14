@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_HCFurnace.MDB
+   RECORTE (lo marca el modelo): PLC_HCFurnace  huecos 0%   (modelo PLC_MC_HCFurnace)
+   indicadores de PLC_MC_HCFurnace: 1
+objeto: PLC_MC_HCFurnace   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_HCFurnace_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_HCFurnace_limpia.png   cargada: true

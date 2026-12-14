@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_RUB02.MDB
+   RECORTE (automatico): PLC_MC_RUB01  huecos 31%   (modelo PLC_MC_RUB02)
+objeto: PLC_MC_RUB02   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_RUB01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_RUB01_limpia.png   cargada: true

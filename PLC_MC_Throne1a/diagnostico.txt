@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_Throne1a.MDB
+   indicadores de PLC_MC_Throne1a: 64
+objeto: PLC_MC_Throne1a   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_DT_MetaTRoom.dds   cargada: true

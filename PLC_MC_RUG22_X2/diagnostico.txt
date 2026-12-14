@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_RUG22_X2.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MC_RUG22_X2_D   (modelo PLC_MC_RUG22_X2)
+   indicadores de PLC_MC_RUG22_X2: 1
+objeto: PLC_MC_RUG22_X2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_RUG22_X2_D.dds   cargada: true

@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_URN01.MDB
+objeto: PLC_MC_URN01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_URN01.dds   cargada: true

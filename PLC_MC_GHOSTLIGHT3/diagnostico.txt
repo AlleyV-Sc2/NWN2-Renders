@@ -1,0 +1,10 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_GHOSTLIGHT3.MDB
+   RECORTE (automatico): PLC_MX_GHOSTLIGHT2  huecos 10%   (modelo PLC_MC_GHOSTLIGHT3)
+   RECORTE (lo marca el modelo): PLC_MX_GHOSTLIGHT2  huecos 10%   (modelo PLC_MC_GHOSTLIGHT3A)
+   indicadores de PLC_MC_GHOSTLIGHT3A: 9
+objeto: PLC_MC_GHOSTLIGHT3   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MX_GHOSTLIGHT2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MX_GHOSTLIGHT2_limpia.png   cargada: true
+objeto: PLC_MC_GHOSTLIGHT3A   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MX_GHOSTLIGHT2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MX_GHOSTLIGHT2_limpia.png   cargada: true

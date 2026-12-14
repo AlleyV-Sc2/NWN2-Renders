@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_FLOORPROP.MDB
+objeto: PLC_MC_FLOORPROP   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_CV_FLOORGLOW.dds   cargada: true

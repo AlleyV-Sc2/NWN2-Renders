@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_RUG01.MDB
+   indicadores de PLC_MC_RUG01: 64
+objeto: PLC_MC_RUG01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_RUG01.dds   cargada: true

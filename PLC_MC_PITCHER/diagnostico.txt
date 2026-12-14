@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_PITCHER.MDB
+   RECORTE (lo marca el modelo): PLC_MC_TUBS01  huecos 3%   (modelo PLC_MC_PITCHER)
+   indicadores de PLC_MC_PITCHER: 9
+objeto: PLC_MC_PITCHER   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TUBS01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TUBS01_limpia.png   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_TORCHTIK.MDB
+   RECORTE (lo marca el modelo): PLC_MC_TORCHTIK  huecos 2%   (modelo PLC_MC_TORCHTIK)
+   indicadores de PLC_MC_TORCHTIK: 1
+objeto: PLC_MC_TORCHTIK   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TORCHTIK_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TORCHTIK_limpia.png   cargada: true

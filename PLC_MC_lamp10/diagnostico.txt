@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_lamp10.MDB
+   RECORTE (lo marca el modelo): PLC_MC_lamp10  huecos 16%   (modelo PLC_MC_Lamp10)
+   indicadores de PLC_MC_Lamp10: 1
+objeto: PLC_MC_Lamp10   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_lamp10_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_lamp10_limpia.png   cargada: true

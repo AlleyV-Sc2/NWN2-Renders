@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_IRONFISTH2.MDB
+   indicadores de PLC_MC_IRONFISTH2A: 8
+objeto: PLC_MC_IRONFISTH2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MX_IRONFISTH1.dds   cargada: true
+objeto: PLC_MC_IRONFISTH2A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MX_IRONFISTH1.dds   cargada: true

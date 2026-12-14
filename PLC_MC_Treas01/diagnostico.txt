@@ -1,0 +1,11 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_Treas01.MDB
+   RECORTE (lo marca el modelo): PLC_MC_Treas01  huecos 47%   (modelo PLC_MC_Treas01A)
+   indicadores de PLC_MC_Treas01A: 9
+   RECORTE (lo marca el modelo): PLC_MC_Treas01  huecos 47%   (modelo PLC_MC_Treas01)
+   indicadores de PLC_MC_Treas01: 1
+objeto: PLC_MC_Treas01A   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Treas01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Treas01_limpia.png   cargada: true
+objeto: PLC_MC_Treas01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Treas01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Treas01_limpia.png   cargada: true

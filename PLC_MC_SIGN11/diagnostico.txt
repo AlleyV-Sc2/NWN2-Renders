@@ -1,0 +1,7 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SIGN11.MDB
+   RECORTE (automatico): PLC_ML_SignP02  huecos 21%   (modelo PLC_MC_SIGN11)
+objeto: PLC_MC_SIGN11   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_ML_SignP02_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_ML_SignP02_limpia.png   cargada: true
+objeto: PLC_MC_SIGN11B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_SIGN11B.dds   cargada: true

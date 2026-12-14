@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_Potion02.MDB
+   indicadores de PLC_MC_POTION02B: 8
+objeto: PLC_MC_POTION02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Alchemy.dds   cargada: true
+objeto: PLC_MC_POTION02A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Potion01.dds   cargada: true
+objeto: PLC_MC_POTION02B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Potion01.dds   cargada: true

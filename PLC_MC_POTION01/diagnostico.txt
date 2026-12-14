@@ -1,0 +1,11 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_POTION01.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MC_Potion01   (modelo PLC_MC_POTION01B)
+   indicadores de PLC_MC_POTION01B: 2
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MC_Potion01   (modelo PLC_MC_POTION01A)
+   indicadores de PLC_MC_POTION01A: 10
+objeto: PLC_MC_POTION01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Alchemy.dds   cargada: true
+objeto: PLC_MC_POTION01B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Potion01.dds   cargada: true
+objeto: PLC_MC_POTION01A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Potion01.dds   cargada: true

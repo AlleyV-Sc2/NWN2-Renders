@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_STONEBLCK3.MDB
+   RECORTE (automatico): TL_CR_Tileset  huecos 5%   (modelo PLC_MC_STONEBLCK3)
+objeto: PLC_MC_STONEBLCK3   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_CR_Tileset_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_CR_Tileset_limpia.png   cargada: true

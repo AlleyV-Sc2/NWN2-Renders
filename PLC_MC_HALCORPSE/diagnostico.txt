@@ -1,0 +1,31 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_HALCORPSE.MDB
+   RECORTE (lo marca el modelo): PLC_MC_HALCORPSE_Body  huecos 4%   (modelo PLC_MC_HALCORPSE)
+   indicadores de PLC_MC_HALCORPSE: 1
+   RECORTE (lo marca el modelo): PLC_MC_HALCORPSED  huecos 25%   (modelo PLC_MC_HALCORPSED)
+   indicadores de PLC_MC_HALCORPSED: 1
+   RECORTE (lo marca el modelo): PLC_MC_HALCORPSE_Body  huecos 4%   (modelo PLC_MC_HALCORPSE_L01)
+   indicadores de PLC_MC_HALCORPSE_L01: 1
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MC_HALCORPSEC   (modelo PLC_MC_HALCORPSE_L01)
+   indicadores de PLC_MC_HALCORPSE_L01: 1
+   RECORTE (lo marca el modelo): PLC_MC_HALCORPSED  huecos 25%   (modelo PLC_MC_HALCORPSE_L01)
+   indicadores de PLC_MC_HALCORPSE_L01: 1
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MX_HALCORPSEB   (modelo PLC_MC_HALCORPSE_L01)
+   indicadores de PLC_MC_HALCORPSE_L01: 1
+   RECORTE (lo marca el modelo): PLC_MC_HALCORPSE_Body  huecos 4%   (modelo PLC_MC_HALCORPSE_L02)
+   indicadores de PLC_MC_HALCORPSE_L02: 1
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MC_HALCORPSEC   (modelo PLC_MC_HALCORPSE_L02)
+   indicadores de PLC_MC_HALCORPSE_L02: 1
+   RECORTE (lo marca el modelo): PLC_MC_HALCORPSED  huecos 25%   (modelo PLC_MC_HALCORPSE_L02)
+   indicadores de PLC_MC_HALCORPSE_L02: 1
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MX_HALCORPSEB   (modelo PLC_MC_HALCORPSE_L02)
+   indicadores de PLC_MC_HALCORPSE_L02: 1
+objeto: PLC_MC_HALCORPSE   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_HALCORPSE_Body_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_HALCORPSE_Body_limpia.png   cargada: true
+objeto: PLC_MC_HALCORPSEB   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MX_HALCORPSEB.dds   cargada: true
+objeto: PLC_MC_HALCORPSEC   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_HALCORPSEC.dds   cargada: true
+objeto: PLC_MC_HALCORPSED   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_HALCORPSED_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_HALCORPSED_limpia.png   cargada: true

@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_RUG15.MDB
+objeto: PLC_MC_RUG15   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_RUG13.dds   cargada: true

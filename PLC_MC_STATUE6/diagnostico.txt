@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_STATUE6.MDB
+   indicadores de PLC_MC_STATUE6_g: 32
+objeto: PLC_MC_STATUE6_g   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STATUE6.dds   cargada: true
+objeto: PLC_MC_STATUE6   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STATUE6.dds   cargada: true

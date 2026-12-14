@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_SIGN10.MDB
+objeto: PLC_MC_SIGN10   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_ML_SIGNP04.dds   cargada: true
+objeto: PLC_MC_SIGN10B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_SIGN10B.dds   cargada: true

@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_FLOOR02.MDB
+   indicadores de PLC_MC_FLOOR02: 64
+objeto: PLC_MC_FLOOR02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Floor01.dds   cargada: true

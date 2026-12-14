@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_TORCHCOV.MDB
+   TEXTURA NO ENCONTRADA: gr_rock02   (modelo vil_150)
+   TEXTURA NO ENCONTRADA: Lamp   (modelo Object15)
+objeto: vil_150   material: Standardmaterial
+objeto: Object15   material: Standardmaterial
