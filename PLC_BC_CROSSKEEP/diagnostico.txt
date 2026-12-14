@@ -1,0 +1,25 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_CROSSKEEP.MDB
+objeto: PLC_BC_CROSSKEEP   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
+objeto: PLC_BC_CROSSKEEPH   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
+objeto: PLC_BC_CROSSKEEPG   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
+objeto: PLC_BC_CROSSKEEPF   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
+objeto: PLC_BC_CROSSKEEPK   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
+objeto: PLC_BC_CROSSKEEPD   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
+objeto: PLC_BC_CROSSKEEPE   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
+objeto: PLC_BC_CROSSKEEPI   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
+objeto: PLC_BC_CROSSKEEPB   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
+objeto: PLC_BC_CROSSKEEPC   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
+objeto: PLC_BC_CROSSKEEPJ   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
+objeto: PLC_BC_CROSSKEEPA   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CROSSKEEP.dds   cargada: true
