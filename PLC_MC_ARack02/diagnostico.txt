@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_ARack02.MDB
+   indicadores de PLC_MC_ARACK02B: 8
+objeto: PLC_MC_ARACK02B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_ARack02.dds   cargada: true
+objeto: PLC_MC_ARACK02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_ML_Smith01.dds   cargada: true

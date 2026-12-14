@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_DECOR03.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_MC_DECOR02   (modelo PLC_MC_DECOR03)
+   indicadores de PLC_MC_DECOR03: 1
+objeto: PLC_MC_DECOR03   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_DECOR02.dds   cargada: true

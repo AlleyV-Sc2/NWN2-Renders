@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_CAGE02.MDB
+   RECORTE (lo marca el modelo): PLC_MC_CAGE01  huecos 26%   (modelo PLC_MC_CAGE02)
+   indicadores de PLC_MC_CAGE02: 1
+objeto: PLC_MC_CAGE02   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_CAGE01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_CAGE01_limpia.png   cargada: true

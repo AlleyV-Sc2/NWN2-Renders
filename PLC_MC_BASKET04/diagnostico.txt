@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_BASKET04.MDB
+objeto:  PLC_MC_BASKET04   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Basket.dds   cargada: true

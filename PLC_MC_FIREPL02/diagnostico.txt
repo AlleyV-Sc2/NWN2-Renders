@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_FIREPL02.MDB
+   RECORTE (lo marca el modelo): PLC_MC_FIREPL02  huecos 6%   (modelo PLC_MC_FIREPL02)
+   indicadores de PLC_MC_FIREPL02: 1
+objeto: PLC_MC_FIREPL02   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_FIREPL02_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_FIREPL02_limpia.png   cargada: true

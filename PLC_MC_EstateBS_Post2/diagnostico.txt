@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_EstateBS_Post2.MDB
+objeto: PLC_MC_EstateBS_Post2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Estate_BShelf.dds   cargada: true

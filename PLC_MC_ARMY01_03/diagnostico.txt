@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_ARMY01_03.MDB
+objeto: PLC_MC_ARMY01_03   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LAUNDRY02.dds   cargada: true

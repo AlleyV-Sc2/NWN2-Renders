@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_Debris04_X2.MDB
+   RECORTE (lo marca el modelo): PLC_MC_Debris01_X2  huecos 14%   (modelo PLC_MC_Debris04_X2)
+   indicadores de PLC_MC_Debris04_X2: 1
+objeto: PLC_MC_Debris04_X2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Debris01_X2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Debris01_X2_limpia.png   cargada: true

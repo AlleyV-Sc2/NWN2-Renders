@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_Curb01.MDB
+   TEXTURA NO ENCONTRADA: TT_GD_Dirt02   (modelo PLC_MC_Curb01)
+objeto: PLC_MC_Curb01   material: Standardmaterial

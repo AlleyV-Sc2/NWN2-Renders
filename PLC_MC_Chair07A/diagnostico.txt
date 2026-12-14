@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_Chair07A.MDB
+objeto: PLC_MC_CHAIR07A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Chair07.dds   cargada: true

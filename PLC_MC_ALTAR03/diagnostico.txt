@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_ALTAR03.MDB
+   RECORTE (automatico): PLC_MC_ALTAR03  huecos 86%   (modelo PLC_MC_ALTAR03)
+objeto: PLC_MC_ALTAR03   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_ALTAR03_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_ALTAR03_limpia.png   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_BookCS06.MDB
+   RECORTE (lo marca el modelo): PLC_MC_BookCs06  huecos 4%   (modelo PLC_MC_BookCS06)
+   indicadores de PLC_MC_BookCS06: 1
+objeto: PLC_MC_BookCS06   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_BookCs06_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_BookCs06_limpia.png   cargada: true

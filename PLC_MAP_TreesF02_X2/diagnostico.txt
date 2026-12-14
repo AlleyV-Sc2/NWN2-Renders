@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MAP_TreesF02_X2.MDB
+objeto: PLC_MAP_TreesF02_X2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MAP_TreesF01_X2.dds   cargada: true

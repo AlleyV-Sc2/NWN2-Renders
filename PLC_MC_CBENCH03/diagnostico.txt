@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_CBENCH03.MDB
+   indicadores de PLC_MC_CBENCH03A: 8
+objeto: PLC_MC_CBENCH03   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_CBENCH03.dds   cargada: true
+objeto: PLC_MC_CBENCH03A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_CBENCH03.dds   cargada: true

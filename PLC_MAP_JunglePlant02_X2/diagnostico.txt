@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MAP_JunglePlant02_X2.MDB
+   RECORTE (lo marca el modelo): PLC_MAP_TreesE01a_X2  huecos 55%   (modelo PLC_MAP_JunglePlant02_X2)
+   indicadores de PLC_MAP_JunglePlant02_X2: 1
+objeto: PLC_MAP_JunglePlant02_X2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MAP_TreesE01a_X2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MAP_TreesE01a_X2_limpia.png   cargada: true

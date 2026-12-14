@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_EstateFireplace.MDB
+objeto: PLC_MC_EstateFirePlace   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_ES_Walls1.dds   cargada: true
+objeto: PLC_MC_EstateFirePlaceB   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_ES_Roof1.dds   cargada: true

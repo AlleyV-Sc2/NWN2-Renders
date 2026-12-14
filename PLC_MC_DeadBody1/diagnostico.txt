@@ -1,0 +1,10 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_DeadBody1.MDB
+   RECORTE (lo marca el modelo): PLC_MC_DeadBody  huecos 5%   (modelo PLC_MC_DeadBody1)
+   indicadores de PLC_MC_DeadBody1: 1
+   RECORTE (lo marca el modelo): PLC_MC_DeadBody  huecos 5%   (modelo PLC_MC_DeadBody1_L01)
+   indicadores de PLC_MC_DeadBody1_L01: 1
+   RECORTE (lo marca el modelo): PLC_MC_DeadBody  huecos 5%   (modelo PLC_MC_DeadBody1_L02)
+   indicadores de PLC_MC_DeadBody1_L02: 1
+objeto: PLC_MC_DeadBody1   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_DeadBody_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_DeadBody_limpia.png   cargada: true

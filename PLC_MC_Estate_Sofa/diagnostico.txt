@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_Estate_Sofa.MDB
+objeto: PLC_MC_Estate_Sofa   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Estate_Sofa.dds   cargada: true

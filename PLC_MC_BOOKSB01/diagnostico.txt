@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_BOOKSB01.MDB
+   indicadores de PLC_MC_BOOKSB01b: 64
+   indicadores de PLC_MC_BOOKSB01b_L01: 64
+   indicadores de PLC_MC_BOOKSB01b_L02: 64
+objeto: PLC_MC_BOOKSB01b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_BOOKSB01b.dds   cargada: true
+objeto: PLC_MC_BOOKSB01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_BOOKSB01.dds   cargada: true

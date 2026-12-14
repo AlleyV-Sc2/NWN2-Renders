@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_ARCANA.MDB
+   RECORTE (lo marca el modelo): PLC_MC_ARCANA  huecos 90%   (modelo PLC_MC_ARCANA)
+   indicadores de PLC_MC_ARCANA: 1
+objeto: PLC_MC_ARCANA   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_ARCANA_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_ARCANA_limpia.png   cargada: true

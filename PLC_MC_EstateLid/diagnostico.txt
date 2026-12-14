@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_EstateLid.MDB
+objeto: PLC_MC_EstateLid   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_ES_Walls1.dds   cargada: true

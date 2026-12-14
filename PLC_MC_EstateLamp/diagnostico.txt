@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_EstateLamp.MDB
+objeto: PLC_MC_EstateLamb   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_EstateLamp.dds   cargada: true

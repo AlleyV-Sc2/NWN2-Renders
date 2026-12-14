@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_Crate01.MDB
+objeto: PLC_MC_CRATE01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_CRATES06.dds   cargada: true
+objeto: PLC_MC_CRATE01B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_CRATES01.dds   cargada: true

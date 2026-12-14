@@ -1,0 +1,69 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_BALCONY4test.MDB
+objeto: TL_SI_STU1_02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_SI_wall01.dds   cargada: true
+objeto: 13   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 23   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 15   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 21   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 20   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 18   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: Object02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 17   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 19   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 24   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 14   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 22   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: Object03   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: Object10   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: PLC_MC_BALCONY13   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 5   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 6   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 4   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: PLC_MC_BALCONY05   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 9   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 10   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 11   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 12   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 25   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 26   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 28   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 27   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 16   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 3   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 7   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true
+objeto: 8   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_STAGE01.dds   cargada: true

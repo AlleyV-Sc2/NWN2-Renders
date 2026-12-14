@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_BOOKCS13.MDB
+objeto: PLC_MC_BOOKCS13   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_BOOKCS01.dds   cargada: true
+objeto: PLC_MC_BOOKCS13B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_BOOK05.dds   cargada: true

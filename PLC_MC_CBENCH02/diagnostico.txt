@@ -1,0 +1,10 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_CBENCH02.MDB
+   RECORTE (automatico): PLC_MC_TUBS01  huecos 3%   (modelo PLC_MC_CBENCH02)
+   indicadores de PLC_MC_CBENCH02A: 8
+   RECORTE (automatico): PLC_MC_TUBS01  huecos 3%   (modelo PLC_MC_CBENCH02_L01)
+   RECORTE (automatico): PLC_MC_TUBS01  huecos 3%   (modelo PLC_MC_CBENCH02_L02)
+objeto: PLC_MC_CBENCH02   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TUBS01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TUBS01_limpia.png   cargada: true
+objeto: PLC_MC_CBENCH02A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_TUBS01.dds   cargada: true

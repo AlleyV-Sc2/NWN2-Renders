@@ -1,0 +1,7 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_COFFIN1.MDB
+   RECORTE (automatico): PLC_MC_Coffin1B  huecos 12%   (modelo PLC_MC_Coffin1B)
+objeto: PLC_MC_Coffin1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_Coffin1A.dds   cargada: true
+objeto: PLC_MC_Coffin1B   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Coffin1B_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Coffin1B_limpia.png   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_CANBRA02.MDB
+   indicadores de PLC_MC_CANBRA02A: 8
+objeto: PLC_MC_CANBRA02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_CANBRA01.dds   cargada: true
+objeto: PLC_MC_CANBRA02A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_CANBRA01.dds   cargada: true

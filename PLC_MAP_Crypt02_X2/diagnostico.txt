@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MAP_Crypt02_X2.MDB
+   RECORTE (automatico): PLC_MAP_Texture01  huecos 14%   (modelo PLC_Map_Crypt02_X2)
+objeto: PLC_Map_Crypt02_X2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MAP_Texture01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MAP_Texture01_limpia.png   cargada: true

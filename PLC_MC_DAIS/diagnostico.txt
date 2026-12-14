@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_DAIS.MDB
+   RECORTE (automatico): TL_SF_tileset  huecos 5%   (modelo PLC_MC_DAIS)
+   indicadores de PLC_MC_DAIS: 128
+objeto: PLC_MC_DAIS   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_SF_tileset_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_SF_tileset_limpia.png   cargada: true

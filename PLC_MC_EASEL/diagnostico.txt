@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MC_EASEL.MDB
+   RECORTE (lo marca el modelo): PLC_MC_Easel  huecos 0%   (modelo PLC_MC_EASEL)
+   indicadores de PLC_MC_EASEL: 1
+objeto: PLC_MC_EASEL   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Easel_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_Easel_limpia.png   cargada: true
