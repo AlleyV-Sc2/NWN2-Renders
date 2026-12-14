@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BS_BOATOV1.MDB
+objeto: PLC_BC_BOATOV1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_BOATOV3.dds   cargada: true

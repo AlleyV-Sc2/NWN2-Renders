@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DT_ILSECRET1.MDB
+   indicadores de PLC_DT_ILSECRET1: 64
+objeto: PLC_DT_ILSECRET1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_IL_Wall01.dds   cargada: true

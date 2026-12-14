@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BR_TEMPLEE01.MDB
+   indicadores de PLC_BR_TEMPLEE01_G: 32
+objeto: PLC_BR_TEMPLEE01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_TEMPLEE02.dds   cargada: true
+objeto: PLC_BR_TEMPLEE01_G   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_TEMPLEE01Win.dds   cargada: true

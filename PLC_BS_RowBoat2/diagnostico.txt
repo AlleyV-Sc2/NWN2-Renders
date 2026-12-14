@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BS_RowBoat2.MDB
+   RECORTE (automatico): PLC_BS_House01  huecos 8%   (modelo PLC_BS_RowBoat2)
+objeto: PLC_BS_RowBoat2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BS_House01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BS_House01_limpia.png   cargada: true

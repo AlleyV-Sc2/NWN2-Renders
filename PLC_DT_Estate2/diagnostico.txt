@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DT_Estate2.MDB
+   indicadores de PLC_DT_Estate2: 64
+objeto: PLC_DT_Estate2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_DT_Estate2.dds   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_GDY_Cabin_X2.MDB
+   RECORTE (lo marca el modelo): PLC_MAP_Goodies01_X2  huecos 10%   (modelo PLC_GDY_Cabin_X2)
+   indicadores de PLC_GDY_Cabin_X2: 1
+objeto: PLC_GDY_Cabin_X2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MAP_Goodies01_X2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MAP_Goodies01_X2_limpia.png   cargada: true

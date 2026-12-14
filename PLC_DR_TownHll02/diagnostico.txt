@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DR_TownHll02.MDB
+   indicadores de PLC_DR_TownHll02: 64
+objeto: PLC_DR_TownHll02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_TOWNHLL01.dds   cargada: true

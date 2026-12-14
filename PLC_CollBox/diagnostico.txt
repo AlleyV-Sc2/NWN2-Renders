@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_CollBox.MDB
+   indicadores de PLC_MC_CollBox: 1
+objeto: PLC_MC_CollBox   material: Standardmaterial

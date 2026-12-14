@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_Loot01.MDB
+   RECORTE (automatico): lootbag  huecos 27%   (modelo PLC_Loot01)
+objeto: PLC_Loot01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\lootbag_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\lootbag_limpia.png   cargada: true

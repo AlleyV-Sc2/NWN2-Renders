@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DN_CAVEENT1.MDB
+   indicadores de PLC_DN_CAVEENT1: 64
+objeto: PLC_DN_CAVEENT1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NL_CaveHole.dds   cargada: true

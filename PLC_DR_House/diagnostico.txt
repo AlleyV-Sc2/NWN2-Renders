@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DR_House.MDB
+   indicadores de PLC_DR_House: 64
+objeto: PLC_DR_House   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_DR_House.dds   cargada: true

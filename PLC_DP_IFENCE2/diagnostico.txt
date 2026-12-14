@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DP_IFENCE2.MDB
+   RECORTE (automatico): PLC_WC_IFence01  huecos 52%   (modelo PLC_DP_IFENCE2)
+objeto: PLC_DP_IFENCE2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_IFence01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_IFence01_limpia.png   cargada: true

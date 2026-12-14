@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BS_GUARDRN.MDB
+objeto: PLC_BS_GUARDRN   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BS_GUARDRN.dds   cargada: true

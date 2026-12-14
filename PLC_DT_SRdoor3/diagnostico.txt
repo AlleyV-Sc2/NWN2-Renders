@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DT_SRdoor3.MDB
+   indicadores de PLC_DT_SRdoor3: 192
+objeto: PLC_DT_SRdoor3   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_DT_SRdoor3_D.dds   cargada: true

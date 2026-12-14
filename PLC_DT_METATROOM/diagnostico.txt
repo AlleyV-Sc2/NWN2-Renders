@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DT_METATROOM.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_DT_MetaTRoom   (modelo PLC_DT_METATROOM)
+   indicadores de PLC_DT_METATROOM: 65
+objeto: PLC_DT_METATROOM   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_DT_MetaTRoom.dds   cargada: true

@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BR_WindML1.MDB
+   RECORTE (lo marca el modelo): PLC_BR_House01  huecos 9%   (modelo PLC_BR_WindML1)
+   indicadores de PLC_BR_WindML1: 1
+objeto: PLC_BR_WindML1   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_House01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_House01_limpia.png   cargada: true
+objeto: PLC_BR_WindML1B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_HouseWin.dds   cargada: true

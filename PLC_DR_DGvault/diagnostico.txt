@@ -1,0 +1,10 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DR_DGvault.MDB
+   indicadores de PLC_DR_DGvault: 64
+   indicadores de PLC_DR_DGvault_01: 64
+   indicadores de PLC_DR_DGvault_02: 64
+objeto: PLC_DR_DGvault   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_DGVault_Door.dds   cargada: true
+objeto: PLC_DR_DGvault_01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_DGVault_Door.dds   cargada: true
+objeto: PLC_DR_DGvault_02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_DGVault_Door.dds   cargada: true

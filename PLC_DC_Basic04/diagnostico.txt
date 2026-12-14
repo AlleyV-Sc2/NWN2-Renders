@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DC_Basic04.MDB
+   indicadores de PLC_DC_Basic04: 64
+objeto: PLC_DC_Basic04   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_DT_STDINT03.dds   cargada: true

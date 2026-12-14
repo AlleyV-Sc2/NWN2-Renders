@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DC_Basic_01.MDB
+objeto: PLC_DC_Basic01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_SDoor.dds   cargada: true

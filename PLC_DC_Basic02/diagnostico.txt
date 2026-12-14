@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DC_Basic02.MDB
+   RECORTE (automatico): PLC_BS_House  huecos 8%   (modelo PLC_DC_Basic02)
+   indicadores de PLC_DC_Basic02: 64
+objeto: PLC_DC_Basic02   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BS_House_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BS_House_limpia.png   cargada: true

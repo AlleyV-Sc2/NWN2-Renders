@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DP_IFENCE1_01.MDB
+   RECORTE (lo marca el modelo): PLC_WC_IFence01  huecos 52%   (modelo PLC_DP_IFENCE1_01)
+   indicadores de PLC_DP_IFENCE1_01: 65
+objeto: PLC_DP_IFENCE1_01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_IFence01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_IFence01_limpia.png   cargada: true

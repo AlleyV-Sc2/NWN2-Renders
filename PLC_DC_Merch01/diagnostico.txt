@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DC_Merch01.MDB
+   indicadores de PLC_DC_Merch01: 64
+objeto: PLC_DC_Merch01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_Slum02.dds   cargada: true

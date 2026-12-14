@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DT_StdInt01.MDB
+   RECORTE (automatico): PLC_DT_STDINT01  huecos 79%   (modelo PLC_DT_STDINT01)
+   indicadores de PLC_DT_STDINT01: 64
+objeto: PLC_DT_STDINT01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_DT_STDINT01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_DT_STDINT01_limpia.png   cargada: true

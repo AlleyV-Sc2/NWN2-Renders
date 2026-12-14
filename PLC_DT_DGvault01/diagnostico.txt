@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DT_DGvault01.MDB
+   indicadores de PLC_DT_DGvault01: 64
+objeto: PLC_DT_DGvault01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_LVaultGate.dds   cargada: true

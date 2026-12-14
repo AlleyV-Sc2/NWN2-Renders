@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DT_SFSECRET1.MDB
+   RECORTE (automatico): TL_SF_tileset  huecos 5%   (modelo PLC_DT_SFSECRET1)
+   indicadores de PLC_DT_SFSECRET1: 64
+objeto: PLC_DT_SFSECRET1   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_SF_tileset_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_SF_tileset_limpia.png   cargada: true

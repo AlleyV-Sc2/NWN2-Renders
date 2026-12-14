@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DR_TownHll01_01.MDB
+objeto: PLC_DR_TownHll01_01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_TOWNHLL01.dds   cargada: true

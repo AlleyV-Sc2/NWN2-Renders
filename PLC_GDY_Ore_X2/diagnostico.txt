@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_GDY_Ore_X2.MDB
+   RECORTE (automatico): PLC_MAP_Goodies01_X2  huecos 10%   (modelo PLC_GDY_Ore_X2)
+objeto: PLC_GDY_Ore_X2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MAP_Goodies01_X2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MAP_Goodies01_X2_limpia.png   cargada: true

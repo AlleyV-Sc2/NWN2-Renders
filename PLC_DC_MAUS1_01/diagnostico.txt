@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DC_MAUS1_01.MDB
+   RECORTE (automatico): PLC_BC_MAUS2  huecos 4%   (modelo PLC_DC_MAUS1_01)
+   indicadores de PLC_DC_MAUS1_01: 64
+objeto: PLC_DC_MAUS1_01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_MAUS2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_MAUS2_limpia.png   cargada: true

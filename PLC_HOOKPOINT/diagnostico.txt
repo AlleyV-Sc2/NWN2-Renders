@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_HOOKPOINT.MDB
+   indicadores de PLC_HOOKPOINT: 64
+objeto: PLC_HOOKPOINT   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_SP_Hookpoint.dds   cargada: true

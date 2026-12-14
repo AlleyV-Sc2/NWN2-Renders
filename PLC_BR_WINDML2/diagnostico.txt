@@ -1,0 +1,9 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BR_WINDML2.MDB
+   RECORTE (automatico): PLC_MC_TUBS01  huecos 3%   (modelo PLC_BR_WINDML2)
+   RECORTE (automatico): PLC_MC_TUBS01  huecos 3%   (modelo PLC_BR_WINDML2_02)
+objeto: PLC_BR_WINDML2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TUBS01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TUBS01_limpia.png   cargada: true
+objeto: PLC_BR_WINDML2_02   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TUBS01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_MC_TUBS01_limpia.png   cargada: true

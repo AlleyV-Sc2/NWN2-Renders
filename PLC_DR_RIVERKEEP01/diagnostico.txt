@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DR_RIVERKEEP01.MDB
+   indicadores de PLC_DR_RIVERKEEP: 64
+objeto: PLC_DR_RIVERKEEP   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_RIVERKEEP01.dds   cargada: true

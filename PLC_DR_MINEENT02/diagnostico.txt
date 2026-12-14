@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DR_MINEENT02.MDB
+objeto: PLC_DR_MINEENT02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MR_MINEENT02.dds   cargada: true

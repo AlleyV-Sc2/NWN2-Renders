@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DT_CVSECRET2.MDB
+   indicadores de PLC_DT_CVSECRET2: 64
+objeto: PLC_DT_CVSECRET2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_DT_Secret_Barrow.dds   cargada: true

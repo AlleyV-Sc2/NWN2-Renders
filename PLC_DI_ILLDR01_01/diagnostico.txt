@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DI_ILLDR01_01.MDB
+objeto: PLC_DI_ILLDR01_01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_DI_IllefranStonedr01.dds   cargada: true

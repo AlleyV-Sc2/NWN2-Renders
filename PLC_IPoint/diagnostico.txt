@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_IPoint.MDB
+objeto: PLC_IPoint   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_SI_genRoof64.dds   cargada: false

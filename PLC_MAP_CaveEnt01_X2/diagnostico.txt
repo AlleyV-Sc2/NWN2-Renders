@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_MAP_CaveEnt01_X2.MDB
+   RECORTE (automatico): TT_MAP_Dirt_01  huecos 99%   (modelo PLC_MAP_CaveEnt01_X2)
+objeto: PLC_MAP_CaveEnt01_X2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TT_MAP_Dirt_01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TT_MAP_Dirt_01_limpia.png   cargada: true

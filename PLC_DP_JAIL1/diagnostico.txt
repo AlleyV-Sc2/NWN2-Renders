@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DP_JAIL1.MDB
+   indicadores de PLC_DP_JAIL1: 64
+objeto: PLC_DP_JAIL1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_JAIL01.dds   cargada: true

@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BR_TKelemvor.MDB
+objeto: PLC_BR_TKelemvor   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_Tkelemvor.dds   cargada: true

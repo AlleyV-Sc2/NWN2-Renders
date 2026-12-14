@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_DR_Mulsantir01S.MDB
+   indicadores de PLC_DR_Mulsantir01S: 64
+objeto: PLC_DR_Mulsantir01S   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_DR_Mulsantir01_S.dds   cargada: true
