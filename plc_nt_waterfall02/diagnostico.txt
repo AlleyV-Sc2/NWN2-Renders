@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\plc_nt_waterfall02.MDB
+   RECORTE (automatico): PLC_NT_waterfall02  huecos 96%   (modelo plc_nt_waterfall02)
+   indicadores de plc_nt_waterfall02: 96
+objeto: plc_nt_waterfall02   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_waterfall02_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_waterfall02_limpia.png   cargada: true

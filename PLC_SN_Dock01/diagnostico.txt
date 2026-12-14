@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_SN_Dock01.MDB
+objeto: PLC_SN_Dock01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_SN_Dock.dds   cargada: true

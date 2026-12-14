@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NT_Cobble.MDB
+   RECORTE (lo marca el modelo): TL_CV_prop03  huecos 19%   (modelo PLC_NT_Cobble)
+   indicadores de PLC_NT_Cobble: 129
+objeto: PLC_NT_Cobble   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_CV_prop03_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_CV_prop03_limpia.png   cargada: true

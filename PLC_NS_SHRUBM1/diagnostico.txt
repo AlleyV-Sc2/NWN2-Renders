@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NS_SHRUBM1.MDB
+   RECORTE (lo marca el modelo): PLC_NS_SHRUBM1  huecos 41%   (modelo PLC_NS_SHRUBM1)
+   indicadores de PLC_NS_SHRUBM1: 1
+objeto: PLC_NS_SHRUBM1   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NS_SHRUBM1_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NS_SHRUBM1_limpia.png   cargada: true

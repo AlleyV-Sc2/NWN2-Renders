@@ -1,0 +1,11 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NT_Platform_okku.MDB
+   RECORTE (lo marca el modelo): PLC_BR_Den01  huecos 18%   (modelo PLC_NT_platform_okkuA)
+   indicadores de PLC_NT_platform_okkuA: 1
+   RECORTE (lo marca el modelo): PLC_NT_flora_rock01  huecos 34%   (modelo PLC_NT_platform_okkuB)
+   indicadores de PLC_NT_platform_okkuB: 1
+objeto: PLC_NT_platform_okkuA   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_Den01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_Den01_limpia.png   cargada: true
+objeto: PLC_NT_platform_okkuB   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_flora_rock01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_flora_rock01_limpia.png   cargada: true

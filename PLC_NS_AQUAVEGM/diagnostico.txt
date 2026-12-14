@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NS_AQUAVEGM.MDB
+   RECORTE (lo marca el modelo): PLC_NS_AQUAVEGM  huecos 40%   (modelo PLC_NS_AQUAVEGM)
+   indicadores de PLC_NS_AQUAVEGM: 1
+objeto: PLC_NS_AQUAVEGM   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NS_AQUAVEGM_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NS_AQUAVEGM_limpia.png   cargada: true

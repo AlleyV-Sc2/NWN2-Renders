@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NR_NEST03.MDB
+   RECORTE (lo marca el modelo): PLC_NR_NEST01  huecos 16%   (modelo PLC_NR_NEST03)
+   indicadores de PLC_NR_NEST03: 1
+objeto: PLC_NR_NEST03   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_NEST01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_NEST01_limpia.png   cargada: true

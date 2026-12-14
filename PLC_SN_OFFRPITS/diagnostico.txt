@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_SN_OFFRPITS.MDB
+   RECORTE (automatico): PLC_SN_OFFRPITS  huecos 6%   (modelo PLC_SN_OFFRPITS)
+objeto: PLC_SN_OFFRPITS   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_SN_OFFRPITS_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_SN_OFFRPITS_limpia.png   cargada: true

@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_SN_Sacred_pool.MDB
+   RECORTE (lo marca el modelo): PLC_SN_Sacred_Pool  huecos 83%   (modelo PLC_SN_Sacred_poolB)
+   indicadores de PLC_SN_Sacred_poolB: 1
+objeto: PLC_SN_Sacred_pool   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_SN_TSTUMP3.dds   cargada: true
+objeto: PLC_SN_Sacred_poolB   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_SN_Sacred_Pool_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_SN_Sacred_Pool_limpia.png   cargada: true

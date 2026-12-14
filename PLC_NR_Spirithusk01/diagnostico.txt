@@ -1,0 +1,11 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NR_Spirithusk01.MDB
+   RECORTE (lo marca el modelo): PLC_NR_Spirithusk01b  huecos 17%   (modelo PLC_NR_Spirithusk01b)
+   indicadores de PLC_NR_Spirithusk01b: 1
+   RECORTE (lo marca el modelo): PLC_NR_Spirithusk01  huecos 31%   (modelo PLC_NR_Spirithusk01)
+   indicadores de PLC_NR_Spirithusk01: 1
+objeto: PLC_NR_Spirithusk01b   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_Spirithusk01b_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_Spirithusk01b_limpia.png   cargada: true
+objeto: PLC_NR_Spirithusk01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_Spirithusk01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_Spirithusk01_limpia.png   cargada: true

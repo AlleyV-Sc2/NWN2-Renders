@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NT_Trunk01.MDB
+   RECORTE (lo marca el modelo): PLC_NT_Trunk01_o  huecos 51%   (modelo PLC_NT_Trunk01B)
+   indicadores de PLC_NT_Trunk01B: 1
+objeto: PLC_NT_Trunk01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NT_Trunk01.dds   cargada: true
+objeto: PLC_NT_Trunk01B   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_Trunk01_o_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_Trunk01_o_limpia.png   cargada: true

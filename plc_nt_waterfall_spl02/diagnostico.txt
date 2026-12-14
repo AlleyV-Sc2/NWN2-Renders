@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\plc_nt_waterfall_spl02.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_NT_waterfall_spl02   (modelo plc_nt_waterfall_spl02)
+   indicadores de plc_nt_waterfall_spl02: 97
+objeto: plc_nt_waterfall_spl02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NT_waterfall_spl02.dds   cargada: true

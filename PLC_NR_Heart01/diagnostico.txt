@@ -1,0 +1,13 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NR_Heart01.MDB
+objeto: PLC_NR_Heart01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NR_Heart02.dds   cargada: true
+objeto: PLC_NR_Heart01_01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NR_Heart02.dds   cargada: true
+objeto: PLC_NR_Heart01_02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NR_Heart02.dds   cargada: true
+objeto: PLC_NR_Heart01_03   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NR_Heart02.dds   cargada: true
+objeto: PLC_NR_Heart01_04   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NR_Heart02.dds   cargada: true
+objeto: PLC_NR_Heart01_05   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NR_Heart02.dds   cargada: true

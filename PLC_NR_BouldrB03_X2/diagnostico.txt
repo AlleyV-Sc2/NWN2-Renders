@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NR_BouldrB03_X2.MDB
+objeto: PLC_NR_BOULDR03_X2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NR_BouldrB01_X2.dds   cargada: true

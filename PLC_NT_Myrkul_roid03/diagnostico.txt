@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NT_Myrkul_roid03.MDB
+objeto: PLC_NT_Myrkul_roid03   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TT_GR_Rocky_06_c.dds   cargada: true

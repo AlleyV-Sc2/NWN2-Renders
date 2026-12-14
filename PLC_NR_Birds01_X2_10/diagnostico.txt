@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NR_Birds01_X2_10.MDB
+   RECORTE (automatico): PLC_NR_Birds01_X2  huecos 5%   (modelo PLC_NR_Birds01_X2_10)
+objeto: PLC_NR_Birds01_X2_10   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_Birds01_X2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_Birds01_X2_limpia.png   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NS_MPATCHL.MDB
+   RECORTE (lo marca el modelo): PLC_NS_MPATCHL  huecos 47%   (modelo PLC_NS_MPATCHL)
+   indicadores de PLC_NS_MPATCHL: 1
+objeto: PLC_NS_MPATCHL   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NS_MPATCHL_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NS_MPATCHL_limpia.png   cargada: true

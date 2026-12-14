@@ -1,0 +1,11 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NT_Mosstone.MDB
+   RECORTE (lo marca el modelo): PLC_NT_Mosstone  huecos 11%   (modelo PLC_NT_Mosstone)
+   indicadores de PLC_NT_Mosstone: 1
+   RECORTE (lo marca el modelo): PLC_NT_Mosstone  huecos 11%   (modelo Object01)
+   indicadores de Object01: 1
+objeto: PLC_NT_Mosstone   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_Mosstone_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_Mosstone_limpia.png   cargada: true
+objeto: Object01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_Mosstone_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_Mosstone_limpia.png   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NT_EyesZehir_X2_05.MDB
+   RECORTE (lo marca el modelo): PLC_NT_EyesZehir_X2_D  huecos 25%   (modelo PLC_NT_EyesZehir_X2_05)
+   indicadores de PLC_NT_EyesZehir_X2_05: 1
+objeto: PLC_NT_EyesZehir_X2_05   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_EyesZehir_X2_D_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NT_EyesZehir_X2_D_limpia.png   cargada: true

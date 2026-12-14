@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_SN_TRIPODM1.MDB
+   indicadores de PLC_SN_TRIPODM1A: 8
+objeto: PLC_SN_TRIPODM1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_SN_TRIPODM1.dds   cargada: true
+objeto: PLC_SN_TRIPODM1A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_SN_TRIPODM1.dds   cargada: true

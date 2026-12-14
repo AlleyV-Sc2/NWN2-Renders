@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NS_TREE01.MDB
+   RECORTE (lo marca el modelo): PLC_NS_TREE01  huecos 16%   (modelo PLC_NS_TREE01)
+   indicadores de PLC_NS_TREE01: 1
+objeto: PLC_NS_TREE01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NS_TREE01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NS_TREE01_limpia.png   cargada: true

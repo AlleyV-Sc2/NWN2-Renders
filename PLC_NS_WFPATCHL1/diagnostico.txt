@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NS_WFPATCHL1.MDB
+   RECORTE (lo marca el modelo): PLC_NS_WFPATCHL1  huecos 52%   (modelo PLC_NS_WFPATCHL1)
+   indicadores de PLC_NS_WFPATCHL1: 1
+objeto: PLC_NS_WFPATCHL1   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NS_WFPATCHL1_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NS_WFPATCHL1_limpia.png   cargada: true

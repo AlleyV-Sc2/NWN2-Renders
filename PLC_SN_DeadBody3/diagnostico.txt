@@ -1,0 +1,9 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_SN_DeadBody3.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_SN_DeadBody2   (modelo PLC_SN_DeadBody3)
+   indicadores de PLC_SN_DeadBody3: 1
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_SN_DeadBody2   (modelo PLC_SN_DeadBody3_L01)
+   indicadores de PLC_SN_DeadBody3_L01: 1
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_SN_DeadBody2   (modelo PLC_SN_DeadBody3_L02)
+   indicadores de PLC_SN_DeadBody3_L02: 1
+objeto: PLC_SN_DeadBody3   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_SN_DeadBody2.dds   cargada: true

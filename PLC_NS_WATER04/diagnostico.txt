@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NS_WATER04.MDB
+   indicadores de PLC_NS_WATER04: 72
+objeto: PLC_NS_WATER04   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NS_WATER04.dds   cargada: true

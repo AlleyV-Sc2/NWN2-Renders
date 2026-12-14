@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NR_TreeCard04.MDB
+   RECORTE (lo marca el modelo): PLC_NR_TreeCard04  huecos 49%   (modelo PLC_NR_TreeCard04)
+   indicadores de PLC_NR_TreeCard04: 1
+objeto: PLC_NR_TreeCard04   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_TreeCard04_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_TreeCard04_limpia.png   cargada: true

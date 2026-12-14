@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NT_Rocks11.MDB
+   RECORTE (lo marca el modelo): TL_CV_prop01  huecos 25%   (modelo PLC_NT_Rocks11_E)
+   indicadores de PLC_NT_Rocks11_E: 1
+objeto: PLC_NT_Rocks11   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_CV_wall01.dds   cargada: true
+objeto: PLC_NT_Rocks11_E   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_CV_prop01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_CV_prop01_limpia.png   cargada: true

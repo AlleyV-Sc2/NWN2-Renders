@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NT_Rocks18.MDB
+   RECORTE (automatico): TL_CV_LAVA  huecos 36%   (modelo PLC_NT_Rocks18_g)
+   indicadores de PLC_NT_Rocks18_g: 32
+objeto: PLC_NT_Rocks18_g   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_CV_LAVA_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\TL_CV_LAVA_limpia.png   cargada: true

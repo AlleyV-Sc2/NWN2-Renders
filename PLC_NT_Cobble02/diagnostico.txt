@@ -1,0 +1,7 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NT_Cobble02.MDB
+   indicadores de PLC_NT_COBBLE02A: 128
+   indicadores de PLC_NT_COBBLE02B: 64
+objeto: PLC_NT_COBBLE02A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_NT_COBBLE02.dds   cargada: true
+objeto: PLC_NT_COBBLE02B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\TL_SM_wall01.dds   cargada: true

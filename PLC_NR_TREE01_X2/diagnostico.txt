@@ -1,0 +1,10 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_NR_TREE01_X2.MDB
+   RECORTE (lo marca el modelo): PLC_NR_TREE01_X2  huecos 31%   (modelo PLC_NR_TREE01_X2)
+   indicadores de PLC_NR_TREE01_X2: 1
+   RECORTE (automatico): PLC_NR_TREE01_X2  huecos 31%   (modelo PLC_NR_TREE01_X2b)
+objeto: PLC_NR_TREE01_X2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_TREE01_X2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_TREE01_X2_limpia.png   cargada: true
+objeto: PLC_NR_TREE01_X2b   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_TREE01_X2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_NR_TREE01_X2_limpia.png   cargada: true

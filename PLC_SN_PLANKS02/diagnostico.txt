@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_SN_PLANKS02.MDB
+   indicadores de PLC_SN_PLANKS02: 64
+objeto: PLC_SN_PLANKS02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_SN_PLANKS01.dds   cargada: true

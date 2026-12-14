@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_SN_ICECHUNKS01.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_SN_ICECHUNKS01   (modelo PLC_SN_ICECHUNKS01)
+   indicadores de PLC_SN_ICECHUNKS01: 1
+objeto: PLC_SN_ICECHUNKS01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_SN_ICECHUNKS01.dds   cargada: true
