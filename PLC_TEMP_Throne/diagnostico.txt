@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_TEMP_Throne.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_DT_MetaTRoom   (modelo PLC_TEMP_Throne)
+   indicadores de PLC_TEMP_Throne: 1
+objeto: PLC_TEMP_Throne   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_DT_MetaTRoom.dds   cargada: true

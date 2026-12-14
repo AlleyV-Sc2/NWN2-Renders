@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_WC_BCity_B02.MDB
+   RECORTE (lo marca el modelo): PLC_WC_BCity  huecos 5%   (modelo PLC_WC_BCity_B02)
+   indicadores de PLC_WC_BCity_B02: 1
+   RECORTE (automatico): PLC_WC_BCity  huecos 5%   (modelo PLC_WC_BCity_B02_L01)
+   RECORTE (automatico): PLC_WC_BCity  huecos 5%   (modelo PLC_WC_BCity_B02_L02)
+objeto: PLC_WC_BCity_B02   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_BCity_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_BCity_limpia.png   cargada: true

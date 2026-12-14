@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_WC_SCwall19.MDB
+objeto: PLC_WC_SCwall19   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_SCwall01.dds   cargada: true

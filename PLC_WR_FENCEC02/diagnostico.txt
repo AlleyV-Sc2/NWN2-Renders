@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_WR_FENCEC02.MDB
+objeto: PLC_WR_FENCEC02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_WR_FENCE.dds   cargada: true

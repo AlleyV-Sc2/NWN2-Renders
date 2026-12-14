@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_WR_MWALL26.MDB
+   RECORTE (lo marca el modelo): PLC_WR_MWALL26  huecos 4%   (modelo PLC_WR_MWALL26)
+   indicadores de PLC_WR_MWALL26: 1
+objeto: PLC_WR_MWALL26   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WR_MWALL26_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WR_MWALL26_limpia.png   cargada: true

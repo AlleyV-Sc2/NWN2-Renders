@@ -1,0 +1,8 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_WC_IFenc_C01_gates.MDB
+   RECORTE (lo marca el modelo): PLC_WC_IFence01  huecos 52%   (modelo gate_R01)
+   indicadores de gate_R01: 1
+   RECORTE (lo marca el modelo): PLC_WC_IFence01  huecos 52%   (modelo gate_L01)
+   indicadores de gate_L01: 1
+objeto: gate_R01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_IFence01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_IFence01_limpia.png   cargada: true

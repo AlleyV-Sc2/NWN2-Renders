@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_WR_MWALL18.MDB
+objeto: PLC_WR_MWALL18   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_WR_Mwall02.dds   cargada: true
