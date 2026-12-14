@@ -1,0 +1,8 @@
+Texturas que no se han encontrado (7). Extraelas del juego y ponlas en la carpeta de texturas:
+gr_lot01
+gr_rock02
+lamp
+plc_mc_sack3
+saw
+sphere
+tt_gd_dirt02

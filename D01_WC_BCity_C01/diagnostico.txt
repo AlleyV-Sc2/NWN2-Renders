@@ -1,0 +1,14 @@
+=== D:\NWN\NWN2_Models\Placeables\D01_WC_BCity_C01.MDB
+   RECORTE (lo marca el modelo): PLC_WC_BCity  huecos 5%   (modelo D01_WC_BCity_C01)
+   indicadores de D01_WC_BCity_C01: 1
+objeto: D01_WC_BCity_C01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_BCity_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_BCity_limpia.png   cargada: true
+   sombra suave: Adv. Ray Traced (shadow_Mode pass1 pass2 ray_Bias blur jitter_amt twoSidedShadows noAreaShadows shadow_Transparent aa_threshold suppress_mat_aa suppress_reflt_aa skip_coplanar coplanar_threshold )
+=== D:\NWN\NWN2_Models\Placeables\D01_WC_BCity_C01.MDB
+   RECORTE (lo marca el modelo): PLC_WC_BCity  huecos 5%   (modelo D01_WC_BCity_C01)
+   indicadores de D01_WC_BCity_C01: 1
+objeto: D01_WC_BCity_C01   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_BCity_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_WC_BCity_limpia.png   cargada: true
+   sombra suave: Adv. Ray Traced (shadow_Mode pass1 pass2 ray_Bias blur jitter_amt twoSidedShadows noAreaShadows shadow_Transparent aa_threshold suppress_mat_aa suppress_reflt_aa skip_coplanar coplanar_threshold )

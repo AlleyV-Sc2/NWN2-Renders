@@ -1,0 +1,4 @@
+D:\NWN\NWN2_Models\Placeables\PLC_MR_Corpse15b.MDB  ->  -- Runtime error: No se pudo abrir o importar
+D:\NWN\NWN2_Models\Placeables\PLC_MR_Corpse16b.MDB  ->  -- Runtime error: No se pudo abrir o importar
+D:\NWN\NWN2_Models\Placeables\PLC_MR_Corpse18b.MDB  ->  -- Runtime error: No se pudo abrir o importar
+D:\NWN\NWN2_Models\Placeables\PLC_MR_Corpse19b.MDB  ->  -- Runtime error: No se pudo abrir o importar
