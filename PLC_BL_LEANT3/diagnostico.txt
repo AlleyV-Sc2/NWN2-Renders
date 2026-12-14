@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BL_LEANT3.MDB
+objeto: PLC_BL_LEANT3   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_ARMY02.dds   cargada: true
+objeto: PLC_BL_LEANT3A   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BL_LEANT2.dds   cargada: true

@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_TentLM1.MDB
+   RECORTE (lo marca el modelo): PLC_BC_TentLarge01  huecos 41%   (modelo PLC_BC_TentLM1)
+   indicadores de PLC_BC_TentLM1: 1
+objeto: PLC_BC_TentLM1   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_TentLarge01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_TentLarge01_limpia.png   cargada: true

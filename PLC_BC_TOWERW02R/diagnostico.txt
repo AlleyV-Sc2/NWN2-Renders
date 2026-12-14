@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_TOWERW02R.MDB
+objeto: PLC_BC_TOWERW02R   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_TOWERW04.dds   cargada: true

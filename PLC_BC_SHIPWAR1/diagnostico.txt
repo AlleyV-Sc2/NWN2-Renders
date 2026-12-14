@@ -1,0 +1,10 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_SHIPWAR1.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_BC_Ships1   (modelo PLC_BC_SHIPWAR1)
+   indicadores de PLC_BC_SHIPWAR1: 1
+   RECORTE (lo marca el modelo): PLC_BC_Ships2  huecos 30%   (modelo PLC_BC_SHIPWARB)
+   indicadores de PLC_BC_SHIPWARB: 1
+objeto: PLC_BC_SHIPWAR1   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_Ships1.dds   cargada: true
+objeto: PLC_BC_SHIPWARB   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_Ships2_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_Ships2_limpia.png   cargada: true

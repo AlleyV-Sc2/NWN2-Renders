@@ -1,0 +1,3 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BL_LEANT4.MDB
+objeto: PLC_BL_LEANT4   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BL_LEANT4.dds   cargada: true

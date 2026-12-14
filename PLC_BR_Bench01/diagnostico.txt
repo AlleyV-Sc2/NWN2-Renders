@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BR_Bench01.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_BR_Bench01   (modelo PLC_BR_Bench01)
+   indicadores de PLC_BR_Bench01: 1
+objeto: PLC_BR_Bench01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_Bench01.dds   cargada: true
