@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_Keep.MDB
+   indicadores de PLC_BC_Keep_G: 32
+objeto: PLC_BC_Keep   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_Keep.dds   cargada: true
+objeto: PLC_BC_Keep_G   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CWatch01Win.dds   cargada: true

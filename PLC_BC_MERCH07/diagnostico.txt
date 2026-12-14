@@ -1,0 +1,11 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_MERCH07.MDB
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_BC_MERCH09   (modelo PLC_BC_MERCH07)
+   indicadores de PLC_BC_MERCH07: 1
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_BC_MERCH09   (modelo PLC_BC_MERCH07_L01)
+   indicadores de PLC_BC_MERCH07_L01: 1
+   AVISO: el modelo pide recorte pero la textura no tiene huecos en el alfa: PLC_BC_MERCH09   (modelo PLC_BC_MERCH07_L02)
+   indicadores de PLC_BC_MERCH07_L02: 1
+objeto: PLC_BC_MERCH07   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_MERCH09.dds   cargada: true
+objeto: PLC_BC_MERCH07b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_Merch07Win.dds   cargada: true

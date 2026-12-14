@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_SHIPFS1.MDB
+   RECORTE (lo marca el modelo): PLC_BC_SHIPFS3  huecos 17%   (modelo PLC_BC_SHIPFS1)
+   indicadores de PLC_BC_SHIPFS1: 1
+objeto: PLC_BC_SHIPFS1   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_SHIPFS3_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_SHIPFS3_limpia.png   cargada: true

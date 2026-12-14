@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_SHIPCAR3c_X2.MDB
+   RECORTE (lo marca el modelo): PLC_BC_SHIPCAR3_X2A_D  huecos 42%   (modelo PLC_BC_SHIPCAR3c_X2)
+   indicadores de PLC_BC_SHIPCAR3c_X2: 1
+objeto: PLC_BC_SHIPCAR3c_X2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_SHIPCAR3_X2A_D_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_SHIPCAR3_X2A_D_limpia.png   cargada: true

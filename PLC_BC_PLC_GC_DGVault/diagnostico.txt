@@ -1,0 +1,13 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_PLC_GC_DGVault.MDB
+objeto: PLC_BC_PLC_GC_DGVault   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_DGVault.dds   cargada: true
+objeto: PLC_BC_PLC_GC_DGVault_03   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_DGVault.dds   cargada: true
+objeto: PLC_BC_PLC_GC_DGVault_02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_DGVault.dds   cargada: true
+objeto: PLC_BC_PLC_GC_DGVault_04   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_DGVault.dds   cargada: true
+objeto: PLC_BC_PLC_GC_DGVault_01   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_DGVault.dds   cargada: true
+objeto: PLC_BC_DGVault_Candles   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_DGVault_Candle.dds   cargada: true

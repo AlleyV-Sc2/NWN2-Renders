@@ -1,0 +1,7 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_HouseRW08.MDB
+objeto: PLC_BC_HouseRW08   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_Estate03.dds   cargada: true
+objeto: PLC_BC_HouseRW08a   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_Estate03.dds   cargada: true
+objeto: PLC_BC_HouseRW08b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_Win1.dds   cargada: true

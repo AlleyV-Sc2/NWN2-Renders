@@ -1,0 +1,12 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_Merch06.MDB
+   RECORTE (lo marca el modelo): PLC_BC_Merch08  huecos 0%   (modelo PLC_BC_Merch06)
+   indicadores de PLC_BC_Merch06: 1
+   RECORTE (lo marca el modelo): PLC_BC_Merch08  huecos 0%   (modelo PLC_BC_Merch06_L01)
+   indicadores de PLC_BC_Merch06_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_Merch08  huecos 0%   (modelo PLC_BC_Merch06_L02)
+   indicadores de PLC_BC_Merch06_L02: 1
+objeto: PLC_BC_Merch06   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_Merch08_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_Merch08_limpia.png   cargada: true
+objeto: PLC_BC_Merch06b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_MC_WINDOWS1.dds   cargada: true

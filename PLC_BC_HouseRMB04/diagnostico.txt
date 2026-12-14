@@ -1,0 +1,12 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_HouseRMB04.MDB
+   RECORTE (lo marca el modelo): PLC_BC_HouseRMB  huecos 8%   (modelo PLC_BC_HouseRMB04)
+   indicadores de PLC_BC_HouseRMB04: 1
+   RECORTE (lo marca el modelo): PLC_BC_HouseRMB  huecos 8%   (modelo PLC_BC_HouseRMB04_L01)
+   indicadores de PLC_BC_HouseRMB04_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_HouseRMB  huecos 8%   (modelo PLC_BC_HouseRMB04_L02)
+   indicadores de PLC_BC_HouseRMB04_L02: 1
+objeto: PLC_BC_HouseRMB04   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_HouseRMB_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_HouseRMB_limpia.png   cargada: true
+objeto: PLC_BC_HouseRMB04b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_HouseRM01Win.dds   cargada: true
