@@ -1,0 +1,4 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_Curb017.MDB
+   indicadores de PLC_BC_Curb017: 64
+objeto: PLC_BC_Curb017   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_Curb05.dds   cargada: true
