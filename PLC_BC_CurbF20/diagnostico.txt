@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_CurbF20.MDB
+   RECORTE (lo marca el modelo): PLC_BC_Curb06  huecos 13%   (modelo PLC_BC_CurbF20_ns)
+   indicadores de PLC_BC_CurbF20_ns: 65
+objeto: PLC_BC_CurbF20_ns   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_Curb06_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_Curb06_limpia.png   cargada: true

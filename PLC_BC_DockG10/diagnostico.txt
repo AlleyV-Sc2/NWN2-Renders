@@ -1,0 +1,82 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_DockG10.MDB
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10)
+   indicadores de PLC_BC_DockG10: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10_L01)
+   indicadores de PLC_BC_DockG10_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10_L02)
+   indicadores de PLC_BC_DockG10_L02: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10a)
+   indicadores de PLC_BC_DockG10a: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10b)
+   indicadores de PLC_BC_DockG10b: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10c)
+   indicadores de PLC_BC_DockG10c: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10d)
+   indicadores de PLC_BC_DockG10d: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10e)
+   indicadores de PLC_BC_DockG10e: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10f)
+   indicadores de PLC_BC_DockG10f: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10g)
+   indicadores de PLC_BC_DockG10g: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10h)
+   indicadores de PLC_BC_DockG10h: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10a_L01)
+   indicadores de PLC_BC_DockG10a_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10b_L01)
+   indicadores de PLC_BC_DockG10b_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10c_L01)
+   indicadores de PLC_BC_DockG10c_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10d_L01)
+   indicadores de PLC_BC_DockG10d_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10e_L01)
+   indicadores de PLC_BC_DockG10e_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10f_L01)
+   indicadores de PLC_BC_DockG10f_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10g_L01)
+   indicadores de PLC_BC_DockG10g_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10h_L01)
+   indicadores de PLC_BC_DockG10h_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10a_L02)
+   indicadores de PLC_BC_DockG10a_L02: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10b_L02)
+   indicadores de PLC_BC_DockG10b_L02: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10c_L02)
+   indicadores de PLC_BC_DockG10c_L02: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10d_L02)
+   indicadores de PLC_BC_DockG10d_L02: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10e_L02)
+   indicadores de PLC_BC_DockG10e_L02: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10f_L02)
+   indicadores de PLC_BC_DockG10f_L02: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10g_L02)
+   indicadores de PLC_BC_DockG10g_L02: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG10h_L02)
+   indicadores de PLC_BC_DockG10h_L02: 1
+objeto: PLC_BC_DockG10   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+objeto: PLC_BC_DockG10a   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+objeto: PLC_BC_DockG10b   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+objeto: PLC_BC_DockG10c   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+objeto: PLC_BC_DockG10d   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+objeto: PLC_BC_DockG10e   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+objeto: PLC_BC_DockG10f   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+objeto: PLC_BC_DockG10g   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+objeto: PLC_BC_DockG10h   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true

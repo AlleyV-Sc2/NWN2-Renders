@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_CWatch03.MDB
+objeto: PLC_BC_CWatch03   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CWatch01.dds   cargada: true
+objeto: PLC_BC_CWatch03b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_CWatch01Win2.dds   cargada: true

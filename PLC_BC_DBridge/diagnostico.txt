@@ -1,0 +1,10 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_DBridge.MDB
+   RECORTE (lo marca el modelo): PLC_BC_DBridge  huecos 4%   (modelo PLC_BC_DBridge)
+   indicadores de PLC_BC_DBridge: 1
+   RECORTE (lo marca el modelo): PLC_BC_DBridge  huecos 4%   (modelo PLC_BC_DBridge_L01)
+   indicadores de PLC_BC_DBridge_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_DBridge  huecos 4%   (modelo PLC_BC_DBridge_L02)
+   indicadores de PLC_BC_DBridge_L02: 1
+objeto: PLC_BC_DBridge   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DBridge_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DBridge_limpia.png   cargada: true

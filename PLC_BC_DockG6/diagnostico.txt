@@ -1,0 +1,10 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BC_DockG6.MDB
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG6)
+   indicadores de PLC_BC_DockG6: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG6_L01)
+   indicadores de PLC_BC_DockG6_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_DockG4  huecos 9%   (modelo PLC_BC_DockG6_L02)
+   indicadores de PLC_BC_DockG6_L02: 1
+objeto: PLC_BC_DockG6   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BC_DockG4_limpia.png   cargada: true
