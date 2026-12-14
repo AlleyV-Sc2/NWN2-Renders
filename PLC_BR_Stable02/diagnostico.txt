@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BR_Stable02.MDB
+objeto: PLC_BR_Stable02_b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_hay.dds   cargada: true
+objeto: PLC_BR_Stable02_a   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_Slum04.dds   cargada: true

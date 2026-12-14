@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BR_InnB2.MDB
+   RECORTE (lo marca el modelo): PLC_BR_HouseB  huecos 0%   (modelo PLC_BR_InnB2)
+   indicadores de PLC_BR_InnB2: 1
+objeto: PLC_BR_InnB2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_HouseB_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_HouseB_limpia.png   cargada: true

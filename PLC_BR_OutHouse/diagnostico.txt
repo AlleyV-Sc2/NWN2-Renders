@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BR_OutHouse.MDB
+   RECORTE (automatico): PLC_BR_House01  huecos 9%   (modelo PLC_BR_OutHouse)
+   RECORTE (automatico): PLC_BR_House01  huecos 9%   (modelo PLC_BR_OutHouse_L01)
+objeto: PLC_BR_OutHouse   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_House01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_House01_limpia.png   cargada: true

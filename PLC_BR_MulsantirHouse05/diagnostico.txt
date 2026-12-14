@@ -1,0 +1,12 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BR_MulsantirHouse05.MDB
+   RECORTE (lo marca el modelo): PLC_BR_MulsantirHouse01  huecos 1%   (modelo PLC_BR_MulsantirHouse05)
+   indicadores de PLC_BR_MulsantirHouse05: 1
+   RECORTE (lo marca el modelo): PLC_BR_MulsantirHouse01  huecos 1%   (modelo PLC_BR_MulsantirHouse05_L01)
+   indicadores de PLC_BR_MulsantirHouse05_L01: 1
+   RECORTE (lo marca el modelo): PLC_BR_MulsantirHouse01  huecos 1%   (modelo PLC_BR_MulsantirHouse05_L02)
+   indicadores de PLC_BR_MulsantirHouse05_L02: 1
+objeto: PLC_BR_MulsantirHouse05   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_MulsantirHouse01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_MulsantirHouse01_limpia.png   cargada: true
+objeto: PLC_BR_MulsantirHouse05B   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BR_MulsantirHouse02.dds   cargada: true

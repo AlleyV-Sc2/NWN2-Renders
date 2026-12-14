@@ -1,0 +1,6 @@
+=== D:\NWN\NWN2_Models\Placeables\PLC_BR_STEPS02.MDB
+   RECORTE (lo marca el modelo): PLC_BR_House01  huecos 9%   (modelo PLC_BR_STEPS02)
+   indicadores de PLC_BR_STEPS02: 1
+objeto: PLC_BR_STEPS02   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_House01_limpia.png   cargada: true
+   textura: C:\Users\Alley\Desktop\Renders\_texturas_limpias\PLC_BR_House01_limpia.png   cargada: true
