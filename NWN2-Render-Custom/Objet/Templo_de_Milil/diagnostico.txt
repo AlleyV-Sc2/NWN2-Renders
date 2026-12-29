@@ -1,0 +1,8 @@
+=== D:\NWN\Convert_Recolor\_modelos_custom\Templo_de_Milil\Templo_de_Milil.mdb
+objeto: PLC_BC_TEMPLEG02   material: Standardmaterial
+   textura: D:\NWN\Convert_Recolor\_modelos_custom\Templo_de_Milil\PLC_BC_TEMPLEG04.dds   cargada: true
+objeto: PLC_BC_TEMPLEG02b   material: Standardmaterial
+   textura: D:\NWN\Convert_Recolor\_modelos_custom\Templo_de_Milil\PLC_BC_Win1.dds   cargada: true
+objeto: PLC_BC_TOWERW04   material: Standardmaterial
+   textura: D:\NWN\Convert_Recolor\_modelos_custom\Templo_de_Milil\PLC_BC_TEMPLEG04.dds   cargada: true
+   sombra suave: Adv. Ray Traced (shadow_Mode pass1 pass2 ray_Bias blur jitter_amt twoSidedShadows noAreaShadows shadow_Transparent aa_threshold suppress_mat_aa suppress_reflt_aa skip_coplanar coplanar_threshold )

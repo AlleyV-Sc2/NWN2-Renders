@@ -1,0 +1,15 @@
+=== D:\NWN\NWN2_Models\MODelrecolor\Sunken1\PLC_BC_Sunken1.MDB
+   RECORTE (lo marca el modelo): PLC_BC_SunkenF  huecos 2%   (modelo PLC_BC_SunkenF)
+   indicadores de PLC_BC_SunkenF: 1
+   RECORTE (lo marca el modelo): PLC_BC_SunkenF  huecos 2%   (modelo PLC_BC_SunkenF_L01)
+   indicadores de PLC_BC_SunkenF_L01: 1
+   RECORTE (lo marca el modelo): PLC_BC_SunkenF  huecos 2%   (modelo PLC_BC_SunkenF_L02)
+   indicadores de PLC_BC_SunkenF_L02: 1
+objeto: PLC_BC_SunkenF   material: Standardmaterial
+   textura: D:\NWN\Convert_Recolor\_texturas_limpias\PLC_BC_SunkenF_limpia.png   cargada: true
+   textura: D:\NWN\Convert_Recolor\_texturas_limpias\PLC_BC_SunkenF_limpia.png   cargada: true
+objeto: PLC_BC_SunkenFb   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_BC_SunkWin.dds   cargada: true
+   sombra suave: Adv. Ray Traced (shadow_Mode pass1 pass2 ray_Bias blur jitter_amt twoSidedShadows noAreaShadows shadow_Transparent aa_threshold suppress_mat_aa suppress_reflt_aa skip_coplanar coplanar_threshold )
+   luces: render Default_Scanline_Renderer, sol 1.0 sombra Adv__Ray_Traced, relleno 0.2, cielo true rebotes 0, cupula 0, ambiente (color 18 19 26)
+   piezas: 2, sin dar sombra: 0, correccion gamma: none

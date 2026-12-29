@@ -1,0 +1,18 @@
+=== D:\NWN\NWN2_Custom_Models\PLC_BC_MiCasa01.mdb
+objeto: PLC_BC_TEMPLEG02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Custom_Models\PLC_BC_TEMPLEG04.dds   cargada: true
+objeto: PLC_BC_TEMPLEG02b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Custom_Models\PLC_BC_Win1.dds   cargada: true
+objeto: PLC_BC_TOWERW04   material: Standardmaterial
+   textura: D:\NWN\NWN2_Custom_Models\PLC_BC_TEMPLEG04.dds   cargada: true
+   sombra suave: Adv. Ray Traced (shadow_Mode pass1 pass2 ray_Bias blur jitter_amt twoSidedShadows noAreaShadows shadow_Transparent aa_threshold suppress_mat_aa suppress_reflt_aa skip_coplanar coplanar_threshold )
+=== D:\NWN\NWN2_Custom_Models\PLC_BC_MiCasa01.mdb
+objeto: PLC_BC_TEMPLEG02   material: Standardmaterial
+   textura: D:\NWN\NWN2_Custom_Models\PLC_BC_TEMPLEG04.dds   cargada: true
+objeto: PLC_BC_TEMPLEG02b   material: Standardmaterial
+   textura: D:\NWN\NWN2_Custom_Models\PLC_BC_Win1.dds   cargada: true
+objeto: PLC_BC_TOWERW04   material: Standardmaterial
+   textura: D:\NWN\NWN2_Custom_Models\PLC_BC_TEMPLEG04.dds   cargada: true
+   sombra suave: Adv. Ray Traced (shadow_Mode pass1 pass2 ray_Bias blur jitter_amt twoSidedShadows noAreaShadows shadow_Transparent aa_threshold suppress_mat_aa suppress_reflt_aa skip_coplanar coplanar_threshold )
+   luces: render Default_Scanline_Renderer, sol 1.0 sombra Adv__Ray_Traced, relleno 0.2, cielo true rebotes 0, cupula 0, ambiente (color 18 19 26)
+   piezas: 3, sin dar sombra: 0, correccion gamma: none

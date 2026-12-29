@@ -1,0 +1,5 @@
+=== D:\NWN\NWN2_Models\MODelrecolor\wagon\PLC_MC_MERCHWAGON2_RE.MDB
+objeto: PLC_MC_MERCHWAGON2   material: Standardmaterial
+   textura: D:\NWN\NWN2_Materials\PLC_SN_MERCHWAGON1.dds   cargada: true
+   luces: render Default_Scanline_Renderer, sol 1.0 sombra Adv__Ray_Traced, relleno 0.2, cielo true rebotes 0, cupula 0, ambiente (color 18 19 26)
+   piezas: 1, sin dar sombra: 0, correccion gamma: none
