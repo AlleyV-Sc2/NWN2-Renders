@@ -1,0 +1,24 @@
+=== C:\Users\Alley\Desktop\sp\DarkPortal.mdb
+objeto: Geoset_0   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\sp\Steps03.tga   cargada: true
+objeto: Geoset_1   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\sp\DarkPortalWall11.tga   cargada: true
+objeto: Geoset_2   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\sp\FirePit03.tga   cargada: true
+objeto: Geoset_3   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\sp\Sword02.tga   cargada: true
+objeto: Geoset_4   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\sp\Glove01.tga   cargada: true
+objeto: Geoset_5   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\sp\Cloth05.tga   cargada: true
+objeto: Geoset_6   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\sp\DarkPortalWall10.tga   cargada: true
+objeto: Geoset_7   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\sp\Shoulder04.tga   cargada: true
+objeto: Geoset_8   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\sp\Face08.tga   cargada: true
+objeto: Geoset_9   material: Standardmaterial
+   textura: C:\Users\Alley\Desktop\sp\Snake06.tga   cargada: true
+   sombra suave: Adv. Ray Traced (shadow_Mode pass1 pass2 ray_Bias blur jitter_amt twoSidedShadows noAreaShadows shadow_Transparent aa_threshold suppress_mat_aa suppress_reflt_aa skip_coplanar coplanar_threshold )
+   luces: render Default_Scanline_Renderer, sol 1.0 sombra Adv__Ray_Traced, relleno 0.2, cielo false rebotes 0, cupula 32, ambiente (color 18 19 26)
+   piezas: 10, sin dar sombra: 0, correccion gamma: none
